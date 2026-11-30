@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-11-30T02:42:21.128Z",
+  "lastMaterialUpdateAt": "2026-11-30T03:20:28.105Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2109,
-    "gradable": 2108,
+    "archived": 2111,
+    "gradable": 2110,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2108/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2110/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.1392426954182421,
-    "totalModelWpaBurnPp": 293.52360194165436,
-    "exactCoachModelAgreement": 0.797438330170778,
-    "actualGoRate": 0.20208728652751423,
-    "modelGoRate": 0.25379506641366223
+    "meanModelWpaBurnPp": 0.13998895150606366,
+    "totalModelWpaBurnPp": 295.37668767779434,
+    "exactCoachModelAgreement": 0.7971563981042654,
+    "actualGoRate": 0.2018957345971564,
+    "modelGoRate": 0.25402843601895736
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 145,
+    "GAME_NOT_FOUND": 144,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -170,6 +170,20 @@
       "endgameDecisions": 5
     },
     {
+      "team": "CLE",
+      "decisions": 73,
+      "gradable": 73,
+      "exactCoachModelAgreement": 0.8082191780821918,
+      "totalModelWpaBurnPp": 11.298134006553301,
+      "meanModelWpaBurnPp": 0.15476895899388085,
+      "costlyMistakes2Pp": 0,
+      "catastrophicMistakes5Pp": 0,
+      "actualGoRate": 0.1232876712328767,
+      "modelGoRate": 0.2191780821917808,
+      "aggressionDelta": -0.0958904109589041,
+      "endgameDecisions": 11
+    },
+    {
       "team": "CAR",
       "decisions": 62,
       "gradable": 62,
@@ -185,16 +199,16 @@
     },
     {
       "team": "LV",
-      "decisions": 69,
-      "gradable": 69,
-      "exactCoachModelAgreement": 0.8115942028985508,
+      "decisions": 70,
+      "gradable": 70,
+      "exactCoachModelAgreement": 0.8142857142857143,
       "totalModelWpaBurnPp": 10.661834029708656,
-      "meanModelWpaBurnPp": 0.15451933376389357,
+      "meanModelWpaBurnPp": 0.15231191471012365,
       "costlyMistakes2Pp": 3,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.2028985507246377,
-      "modelGoRate": 0.2753623188405797,
-      "aggressionDelta": -0.07246376811594203,
+      "actualGoRate": 0.2,
+      "modelGoRate": 0.2714285714285714,
+      "aggressionDelta": -0.07142857142857142,
       "endgameDecisions": 11
     },
     {
@@ -210,20 +224,6 @@
       "modelGoRate": 0.2894736842105263,
       "aggressionDelta": -0.13157894736842105,
       "endgameDecisions": 6
-    },
-    {
-      "team": "CLE",
-      "decisions": 72,
-      "gradable": 72,
-      "exactCoachModelAgreement": 0.8194444444444444,
-      "totalModelWpaBurnPp": 9.445048270413341,
-      "meanModelWpaBurnPp": 0.13118122597796308,
-      "costlyMistakes2Pp": 0,
-      "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.125,
-      "modelGoRate": 0.20833333333333334,
-      "aggressionDelta": -0.08333333333333333,
-      "endgameDecisions": 11
     },
     {
       "team": "NYJ",
@@ -1145,6 +1145,48 @@
   ],
   "recent": [
     {
+      "id": "401873086:4018730862595",
+      "capturedAt": "2026-11-30T03:20:28.104Z",
+      "gameName": "LV @ CLE",
+      "kickoff": "2026-11-30T01:20Z",
+      "offense": "LV",
+      "defense": "CLE",
+      "quarter": 3,
+      "clock": "7:15",
+      "ydstogo": 2,
+      "yardline100": 89,
+      "scoreDiff": 0,
+      "actual": "PUNT",
+      "optimal": "PUNT",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
+      "id": "401873086:4018730862490",
+      "capturedAt": "2026-11-30T03:20:28.053Z",
+      "gameName": "LV @ CLE",
+      "kickoff": "2026-11-30T01:20Z",
+      "offense": "CLE",
+      "defense": "LV",
+      "quarter": 3,
+      "clock": "9:18",
+      "ydstogo": 1,
+      "yardline100": 48,
+      "scoreDiff": 0,
+      "actual": "PUNT",
+      "optimal": "GO",
+      "grade": "C",
+      "modelWpaBurnPp": 1.8530857361399589,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
       "id": "401873086:4018730861727",
       "capturedAt": "2026-11-30T02:41:51.847Z",
       "gameName": "LV @ CLE",
@@ -1945,48 +1987,6 @@
       "optimal": "GO",
       "grade": "A+",
       "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873093:4018730932157",
-      "capturedAt": "2026-11-29T22:40:47.499Z",
-      "gameName": "NE @ LAC",
-      "kickoff": "2026-11-29T21:05Z",
-      "offense": "NE",
-      "defense": "LAC",
-      "quarter": 2,
-      "clock": "0:27",
-      "ydstogo": 9,
-      "yardline100": 73,
-      "scoreDiff": 14,
-      "actual": "PUNT",
-      "optimal": "PUNT",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873093:4018730931705",
-      "capturedAt": "2026-11-29T22:40:47.496Z",
-      "gameName": "NE @ LAC",
-      "kickoff": "2026-11-29T21:05Z",
-      "offense": "LAC",
-      "defense": "NE",
-      "quarter": 2,
-      "clock": "5:44",
-      "ydstogo": 2,
-      "yardline100": 53,
-      "scoreDiff": -7,
-      "actual": "PUNT",
-      "optimal": "GO",
-      "grade": "A",
-      "modelWpaBurnPp": 0.4645298492090999,
       "certainty": "TOSS-UP",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
