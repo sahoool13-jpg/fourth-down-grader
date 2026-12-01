@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-01T02:28:11.158Z",
+  "lastMaterialUpdateAt": "2026-12-01T03:25:32.017Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2125,
-    "gradable": 2124,
+    "archived": 2126,
+    "gradable": 2125,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2124/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2125/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.1403392327918887,
+    "meanModelWpaBurnPp": 0.14027319079998662,
     "totalModelWpaBurnPp": 298.0805304499716,
-    "exactCoachModelAgreement": 0.7975517890772128,
-    "actualGoRate": 0.2010357815442561,
-    "modelGoRate": 0.2528248587570621
+    "exactCoachModelAgreement": 0.7976470588235294,
+    "actualGoRate": 0.20141176470588235,
+    "modelGoRate": 0.2531764705882353
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 146,
+    "GAME_NOT_FOUND": 145,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -157,16 +157,16 @@
     },
     {
       "team": "CAR",
-      "decisions": 65,
-      "gradable": 65,
-      "exactCoachModelAgreement": 0.7692307692307693,
+      "decisions": 66,
+      "gradable": 66,
+      "exactCoachModelAgreement": 0.7727272727272727,
       "totalModelWpaBurnPp": 12.698035535506882,
-      "meanModelWpaBurnPp": 0.19535439285395204,
+      "meanModelWpaBurnPp": 0.19239447781071034,
       "costlyMistakes2Pp": 1,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.27692307692307694,
-      "modelGoRate": 0.23076923076923078,
-      "aggressionDelta": 0.046153846153846156,
+      "actualGoRate": 0.2878787878787879,
+      "modelGoRate": 0.24242424242424243,
+      "aggressionDelta": 0.045454545454545456,
       "endgameDecisions": 7
     },
     {
@@ -1145,6 +1145,27 @@
   ],
   "recent": [
     {
+      "id": "401873094:4018730942589",
+      "capturedAt": "2026-12-01T03:25:32.016Z",
+      "gameName": "CAR @ TB",
+      "kickoff": "2026-12-01T01:15Z",
+      "offense": "CAR",
+      "defense": "TB",
+      "quarter": 3,
+      "clock": "9:37",
+      "ydstogo": 1,
+      "yardline100": 5,
+      "scoreDiff": 3,
+      "actual": "GO",
+      "optimal": "GO",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "CLEAR",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
       "id": "401873094:4018730941332",
       "capturedAt": "2026-12-01T02:27:40.715Z",
       "gameName": "CAR @ TB",
@@ -1968,27 +1989,6 @@
       "optimal": "GO",
       "grade": "A",
       "modelWpaBurnPp": 0.1450988721353852,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873093:4018730933437",
-      "capturedAt": "2026-11-29T23:40:49.228Z",
-      "gameName": "NE @ LAC",
-      "kickoff": "2026-11-29T21:05Z",
-      "offense": "LAC",
-      "defense": "NE",
-      "quarter": 4,
-      "clock": "12:45",
-      "ydstogo": 10,
-      "yardline100": 50,
-      "scoreDiff": -25,
-      "actual": "GO",
-      "optimal": "GO",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
       "certainty": "TOSS-UP",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
