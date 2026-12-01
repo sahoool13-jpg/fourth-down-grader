@@ -220829,6 +220829,212 @@
       },
       "reference": null,
       "snapshotHash": "f3bafca896a593e42618ebadafaad67b8f40d8476197e23bdeee000431832e76"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873094:401873094680",
+      "season": 2026,
+      "capturedAt": "2026-12-01T01:51:24.407Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873094",
+        "name": "CAR @ TB",
+        "kickoff": "2026-12-01T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "29",
+        "abbreviation": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "defense": {
+        "id": "27",
+        "abbreviation": "TB",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "2:17",
+        "secondsRemaining": 2837,
+        "ydstogo": 3,
+        "yardline100": 3,
+        "fieldPositionText": "TB 3",
+        "scoreDiff": 0,
+        "scoreText": "CAR 0–0 TB",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.3911,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873094680",
+        "actual": "FG",
+        "situationText": "4th & Goal at TB 3"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.01737137521037896,
+          "baselineWp": 0.3911,
+          "options": {
+            "GO": 0.37299090936376017,
+            "FG": 0.3556195341533812,
+            "PUNT": 0.31798312460155664
+          },
+          "grade": "C",
+          "wpRegret": 0.01737137521037896,
+          "wpRegretPp": 1.7371375210378959,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.01737137521037896,
+          "baselineWp": 0.3911,
+          "options": {
+            "GO": 0.37299090936376017,
+            "FG": 0.3556195341533812,
+            "PUNT": 0.31798312460155664
+          },
+          "grade": "C",
+          "wpRegret": 0.01737137521037896,
+          "wpRegretPp": 1.7371375210378959,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "983f837085e314c7c5f1a51d4c5ff026d7120be8436d465c5a4fee991ebad109"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873094:401873094810",
+      "season": 2026,
+      "capturedAt": "2026-12-01T01:51:24.473Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873094",
+        "name": "CAR @ TB",
+        "kickoff": "2026-12-01T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "27",
+        "abbreviation": "TB",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "defense": {
+        "id": "29",
+        "abbreviation": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "0:46",
+        "secondsRemaining": 2746,
+        "ydstogo": 12,
+        "yardline100": 68,
+        "fieldPositionText": "TB 32",
+        "scoreDiff": -3,
+        "scoreText": "TB 0–3 CAR",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5523,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873094810",
+        "actual": "PUNT",
+        "situationText": "4th & 12 at TB 32"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.01734951347565028,
+          "baselineWp": 0.5523,
+          "options": {
+            "GO": 0.5156647447428059,
+            "FG": null,
+            "PUNT": 0.5330142582184562
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.01734951347565028,
+          "baselineWp": 0.5523,
+          "options": {
+            "GO": 0.5156647447428059,
+            "FG": null,
+            "PUNT": 0.5330142582184562
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "0955f48558159188f3e59133e37eb0b0b51654164fd3b21df334ef8beefd6f70"
     }
   ]
 }
