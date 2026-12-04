@@ -221979,6 +221979,212 @@
       },
       "reference": null,
       "snapshotHash": "0955f48558159188f3e59133e37eb0b0b51654164fd3b21df334ef8beefd6f70"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873096:401873096198",
+      "season": 2026,
+      "capturedAt": "2026-12-04T01:35:03.132Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "13:15",
+        "secondsRemaining": 3495,
+        "ydstogo": 15,
+        "yardline100": 58,
+        "fieldPositionText": "KC 42",
+        "scoreDiff": 0,
+        "scoreText": "KC 0–0 LAR",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.44699999999999995,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873096198",
+        "actual": "PUNT",
+        "situationText": "4th & 15 at KC 42"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.014334659190995136,
+          "baselineWp": 0.44699999999999995,
+          "options": {
+            "GO": 0.4161393706136232,
+            "FG": null,
+            "PUNT": 0.43047402980461835
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.014334659190995136,
+          "baselineWp": 0.44699999999999995,
+          "options": {
+            "GO": 0.4161393706136232,
+            "FG": null,
+            "PUNT": 0.43047402980461835
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "2f11b741fe586a382aec696561c732ec72bb8aed2aabe75b39319f7495533553"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873096:401873096440",
+      "season": 2026,
+      "capturedAt": "2026-12-04T01:35:03.326Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "7:32",
+        "secondsRemaining": 3152,
+        "ydstogo": 12,
+        "yardline100": 39,
+        "fieldPositionText": "KC 39",
+        "scoreDiff": 0,
+        "scoreText": "LAR 0–0 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5301,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873096440",
+        "actual": "PUNT",
+        "situationText": "4th & 12 at KC 39"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.02196969562574569,
+          "baselineWp": 0.5301,
+          "options": {
+            "GO": 0.5009277756363127,
+            "FG": 0.5228974712620584,
+            "PUNT": 0.5006997617453491
+          },
+          "grade": "C",
+          "wpRegret": 0.022197709516709296,
+          "wpRegretPp": 2.2197709516709296,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.02196969562574569,
+          "baselineWp": 0.5301,
+          "options": {
+            "GO": 0.5009277756363127,
+            "FG": 0.5228974712620584,
+            "PUNT": 0.5006997617453491
+          },
+          "grade": "C",
+          "wpRegret": 0.022197709516709296,
+          "wpRegretPp": 2.2197709516709296,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "71dfd1062754a9b0dd97ec847e650cba351d2f5ceb67d4f07bb7a26cb9b00cb8"
     }
   ]
 }
