@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-04T02:42:37.239Z",
+  "lastMaterialUpdateAt": "2026-12-04T03:18:16.487Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2137,
-    "gradable": 2136,
+    "archived": 2139,
+    "gradable": 2138,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2136/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2138/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14059002874608728,
-    "totalModelWpaBurnPp": 300.30030140164246,
-    "exactCoachModelAgreement": 0.7982209737827716,
-    "actualGoRate": 0.20177902621722846,
-    "modelGoRate": 0.2532771535580524
+    "meanModelWpaBurnPp": 0.14142513052283046,
+    "totalModelWpaBurnPp": 302.3669290578115,
+    "exactCoachModelAgreement": 0.7979420018709074,
+    "actualGoRate": 0.20159027128157156,
+    "modelGoRate": 0.25350795135640786
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 147,
+    "GAME_NOT_FOUND": 146,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -73,16 +73,16 @@
     },
     {
       "team": "LAR",
-      "decisions": 61,
-      "gradable": 61,
-      "exactCoachModelAgreement": 0.7213114754098361,
-      "totalModelWpaBurnPp": 22.133366408652677,
-      "meanModelWpaBurnPp": 0.3628420722729947,
-      "costlyMistakes2Pp": 4,
+      "decisions": 62,
+      "gradable": 62,
+      "exactCoachModelAgreement": 0.7096774193548387,
+      "totalModelWpaBurnPp": 24.199994064821723,
+      "meanModelWpaBurnPp": 0.3903224849164794,
+      "costlyMistakes2Pp": 5,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.19672131147540983,
-      "modelGoRate": 0.16393442622950818,
-      "aggressionDelta": 0.03278688524590164,
+      "actualGoRate": 0.1935483870967742,
+      "modelGoRate": 0.1774193548387097,
+      "aggressionDelta": 0.016129032258064516,
       "endgameDecisions": 5
     },
     {
@@ -395,16 +395,16 @@
     },
     {
       "team": "KC",
-      "decisions": 64,
-      "gradable": 64,
-      "exactCoachModelAgreement": 0.796875,
+      "decisions": 65,
+      "gradable": 65,
+      "exactCoachModelAgreement": 0.8,
       "totalModelWpaBurnPp": 5.379305681339375,
-      "meanModelWpaBurnPp": 0.08405165127092773,
+      "meanModelWpaBurnPp": 0.08275854894368269,
       "costlyMistakes2Pp": 1,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.171875,
-      "modelGoRate": 0.28125,
-      "aggressionDelta": -0.109375,
+      "actualGoRate": 0.16923076923076924,
+      "modelGoRate": 0.27692307692307694,
+      "aggressionDelta": -0.1076923076923077,
       "endgameDecisions": 11
     },
     {
@@ -1122,21 +1122,21 @@
       "referenceRegretPp": null
     },
     {
-      "id": "401872969:4018729694310",
-      "eventId": "401872969",
-      "gameName": "JAX @ CIN",
-      "offense": "JAX",
-      "defense": "CIN",
-      "quarter": 4,
-      "clock": "1:56",
-      "ydstogo": 8,
-      "yardline100": 53,
-      "scoreDiff": 5,
-      "actual": "PUNT",
+      "id": "401873096:4018730962577",
+      "eventId": "401873096",
+      "gameName": "KC @ LAR",
+      "offense": "LAR",
+      "defense": "KC",
+      "quarter": 3,
+      "clock": "10:03",
+      "ydstogo": 4,
+      "yardline100": 4,
+      "scoreDiff": -2,
+      "actual": "FG",
       "optimal": "GO",
       "grade": "C",
-      "modelWpaBurnPp": 1.9840345542606275,
-      "certainty": "LEAN",
+      "modelWpaBurnPp": 2.0666276561690458,
+      "certainty": "CLEAR",
       "endgameTags": [],
       "description": null,
       "referenceOptimal": null,
@@ -1144,6 +1144,48 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873096:4018730962577",
+      "capturedAt": "2026-12-04T03:18:16.486Z",
+      "gameName": "KC @ LAR",
+      "kickoff": "2026-12-04T01:15Z",
+      "offense": "LAR",
+      "defense": "KC",
+      "quarter": 3,
+      "clock": "10:03",
+      "ydstogo": 4,
+      "yardline100": 4,
+      "scoreDiff": -2,
+      "actual": "FG",
+      "optimal": "GO",
+      "grade": "C",
+      "modelWpaBurnPp": 2.0666276561690458,
+      "certainty": "CLEAR",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
+      "id": "401873096:4018730962261",
+      "capturedAt": "2026-12-04T03:18:16.481Z",
+      "gameName": "KC @ LAR",
+      "kickoff": "2026-12-04T01:15Z",
+      "offense": "KC",
+      "defense": "LAR",
+      "quarter": 2,
+      "clock": "0:04",
+      "ydstogo": 10,
+      "yardline100": 14,
+      "scoreDiff": -1,
+      "actual": "FG",
+      "optimal": "FG",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "CLEAR",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873096:4018730961774",
       "capturedAt": "2026-12-04T02:42:02.549Z",
@@ -1949,50 +1991,6 @@
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []
-    },
-    {
-      "id": "401873092:4018730923706",
-      "capturedAt": "2026-11-30T00:39:28.725Z",
-      "gameName": "WSH @ ARI",
-      "kickoff": "2026-11-29T21:25Z",
-      "offense": "WSH",
-      "defense": "ARI",
-      "quarter": 4,
-      "clock": "3:01",
-      "ydstogo": 4,
-      "yardline100": 35,
-      "scoreDiff": 14,
-      "actual": "FG",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873092:4018730923564",
-      "capturedAt": "2026-11-30T00:39:28.714Z",
-      "gameName": "WSH @ ARI",
-      "kickoff": "2026-11-29T21:25Z",
-      "offense": "ARI",
-      "defense": "WSH",
-      "quarter": 4,
-      "clock": "3:58",
-      "ydstogo": 4,
-      "yardline100": 10,
-      "scoreDiff": -17,
-      "actual": "FG",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": [
-        "FG_DOES_NOT_TIE_OR_LEAD"
-      ]
     }
   ]
 }

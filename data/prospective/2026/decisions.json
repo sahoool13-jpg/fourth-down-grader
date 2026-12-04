@@ -222398,6 +222398,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873096:4018730962261",
+      "season": 2026,
+      "capturedAt": "2026-12-04T03:18:16.481Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "0:04",
+        "secondsRemaining": 1804,
+        "ydstogo": 10,
+        "yardline100": 14,
+        "fieldPositionText": "LAR 14",
+        "scoreDiff": -1,
+        "scoreText": "KC 6–7 LAR",
+        "timeouts": 0,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5265,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018730962261",
+        "actual": "FG",
+        "situationText": "4th & 10 at LAR 14"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.02213289911593519,
+          "baselineWp": 0.5265,
+          "options": {
+            "GO": 0.47464762571404173,
+            "FG": 0.4967805248299769,
+            "PUNT": 0.45095204571672526
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.02213289911593519,
+          "baselineWp": 0.5265,
+          "options": {
+            "GO": 0.47464762571404173,
+            "FG": 0.4967805248299769,
+            "PUNT": 0.45095204571672526
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "d220db5aabad7c9d5e63016cf632c2b2ea4f4438c8e60f83ea08669ff549732f"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873096:4018730962577",
+      "season": 2026,
+      "capturedAt": "2026-12-04T03:18:16.486Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "10:03",
+        "secondsRemaining": 1503,
+        "ydstogo": 4,
+        "yardline100": 4,
+        "fieldPositionText": "KC 4",
+        "scoreDiff": -2,
+        "scoreText": "LAR 7–9 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5317,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018730962577",
+        "actual": "FG",
+        "situationText": "4th & Goal at KC 4"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "CLEAR",
+          "edge": 0.020666276561690455,
+          "baselineWp": 0.5317,
+          "options": {
+            "GO": 0.49285545791333674,
+            "FG": 0.4721891813516463,
+            "PUNT": 0.42134788441938675
+          },
+          "grade": "C",
+          "wpRegret": 0.020666276561690455,
+          "wpRegretPp": 2.0666276561690458,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "CLEAR",
+          "edge": 0.020666276561690455,
+          "baselineWp": 0.5317,
+          "options": {
+            "GO": 0.49285545791333674,
+            "FG": 0.4721891813516463,
+            "PUNT": 0.42134788441938675
+          },
+          "grade": "C",
+          "wpRegret": 0.020666276561690455,
+          "wpRegretPp": 2.0666276561690458,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "04bfba844a69119aa7d02a55165b822dd85f8dcbe09f7978db0d77b81e861b3b"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873096:401873096440",
       "season": 2026,
       "capturedAt": "2026-12-04T01:35:03.326Z",
