@@ -222606,6 +222606,418 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873096:4018730962879",
+      "season": 2026,
+      "capturedAt": "2026-12-04T03:41:01.918Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "4:22",
+        "secondsRemaining": 1162,
+        "ydstogo": 21,
+        "yardline100": 89,
+        "fieldPositionText": "LAR 11",
+        "scoreDiff": 1,
+        "scoreText": "LAR 10–9 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4942,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018730962879",
+        "actual": "PUNT",
+        "situationText": "4th & 21 at LAR 11"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "CLEAR",
+          "edge": 0.0642012654172271,
+          "baselineWp": 0.4942,
+          "options": {
+            "GO": 0.39776995237279095,
+            "FG": null,
+            "PUNT": 0.46197121779001804
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "CLEAR",
+          "edge": 0.0642012654172271,
+          "baselineWp": 0.4942,
+          "options": {
+            "GO": 0.39776995237279095,
+            "FG": null,
+            "PUNT": 0.46197121779001804
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "7818425f30131f6ccc270e544917ac1e9c9d841d6e8e5b95f50f21d2478d992a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873096:4018730963058",
+      "season": 2026,
+      "capturedAt": "2026-12-04T03:41:02.013Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "1:30",
+        "secondsRemaining": 990,
+        "ydstogo": 12,
+        "yardline100": 31,
+        "fieldPositionText": "LAR 31",
+        "scoreDiff": -1,
+        "scoreText": "KC 9–10 LAR",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4841,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018730963058",
+        "actual": "FG",
+        "situationText": "4th & 12 at LAR 31"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.0405402598638554,
+          "baselineWp": 0.4841,
+          "options": {
+            "GO": 0.4165888996707407,
+            "FG": 0.4571291595345961,
+            "PUNT": 0.4063192417068607
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.0405402598638554,
+          "baselineWp": 0.4841,
+          "options": {
+            "GO": 0.4165888996707407,
+            "FG": 0.4571291595345961,
+            "PUNT": 0.4063192417068607
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "c2b8ff22665848cdeac773a964ebfab5de9ca498ac93196511d8586451d5bf37"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873096:4018730963183",
+      "season": 2026,
+      "capturedAt": "2026-12-04T03:41:02.115Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "0:31",
+        "secondsRemaining": 931,
+        "ydstogo": 12,
+        "yardline100": 63,
+        "fieldPositionText": "LAR 37",
+        "scoreDiff": 1,
+        "scoreText": "LAR 10–9 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5395,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018730963183",
+        "actual": "PUNT",
+        "situationText": "4th & 12 at LAR 37"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "CLEAR",
+          "edge": 0.026597518806339537,
+          "baselineWp": 0.5395,
+          "options": {
+            "GO": 0.47953981565316195,
+            "FG": null,
+            "PUNT": 0.5061373344595015
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "CLEAR",
+          "edge": 0.026597518806339537,
+          "baselineWp": 0.5395,
+          "options": {
+            "GO": 0.47953981565316195,
+            "FG": null,
+            "PUNT": 0.5061373344595015
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "ceec0ff0513390732642d3a8d51e1d3859e9d443b10b9f0d8b03f3e18b96ef03"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873096:4018730963401",
+      "season": 2026,
+      "capturedAt": "2026-12-04T03:41:02.151Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873096",
+        "name": "KC @ LAR",
+        "kickoff": "2026-12-04T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "12:14",
+        "secondsRemaining": 734,
+        "ydstogo": 1,
+        "yardline100": 22,
+        "fieldPositionText": "LAR 22",
+        "scoreDiff": -1,
+        "scoreText": "KC 9–10 LAR",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5155000000000001,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018730963401",
+        "actual": "GO",
+        "situationText": "4th & 1 at LAR 22"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.001972700299282648,
+          "baselineWp": 0.5155000000000001,
+          "options": {
+            "GO": 0.47642607714371144,
+            "FG": 0.4744533768444288,
+            "PUNT": 0.38940162262027805
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.001972700299282648,
+          "baselineWp": 0.5155000000000001,
+          "options": {
+            "GO": 0.47642607714371144,
+            "FG": 0.4744533768444288,
+            "PUNT": 0.38940162262027805
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "8dc20ffdc468d332ea20f02cd1fbdfade16ceb323bfdc6b04463d126db4c9ac9"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873096:401873096440",
       "season": 2026,
       "capturedAt": "2026-12-04T01:35:03.326Z",
