@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-04T03:41:35.609Z",
+  "lastMaterialUpdateAt": "2026-12-04T04:15:30.593Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2143,
-    "gradable": 2142,
+    "archived": 2144,
+    "gradable": 2143,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2142/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2143/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14116103130616783,
+    "meanModelWpaBurnPp": 0.14109516054960872,
     "totalModelWpaBurnPp": 302.3669290578115,
-    "exactCoachModelAgreement": 0.7983193277310925,
-    "actualGoRate": 0.20168067226890757,
-    "modelGoRate": 0.2535014005602241
+    "exactCoachModelAgreement": 0.7984134391040597,
+    "actualGoRate": 0.20205319645356976,
+    "modelGoRate": 0.2538497433504433
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 147,
+    "GAME_NOT_FOUND": 146,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -73,17 +73,17 @@
     },
     {
       "team": "LAR",
-      "decisions": 64,
-      "gradable": 64,
-      "exactCoachModelAgreement": 0.71875,
+      "decisions": 65,
+      "gradable": 65,
+      "exactCoachModelAgreement": 0.7230769230769231,
       "totalModelWpaBurnPp": 24.199994064821723,
-      "meanModelWpaBurnPp": 0.3781249072628394,
+      "meanModelWpaBurnPp": 0.3723076009972573,
       "costlyMistakes2Pp": 5,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.1875,
-      "modelGoRate": 0.171875,
-      "aggressionDelta": 0.015625,
-      "endgameDecisions": 5
+      "actualGoRate": 0.2,
+      "modelGoRate": 0.18461538461538463,
+      "aggressionDelta": 0.015384615384615385,
+      "endgameDecisions": 6
     },
     {
       "team": "NO",
@@ -1145,6 +1145,27 @@
   ],
   "recent": [
     {
+      "id": "401873096:4018730963740",
+      "capturedAt": "2026-12-04T04:15:30.591Z",
+      "gameName": "KC @ LAR",
+      "kickoff": "2026-12-04T01:15Z",
+      "offense": "LAR",
+      "defense": "KC",
+      "quarter": 4,
+      "clock": "4:32",
+      "ydstogo": 2,
+      "yardline100": 29,
+      "scoreDiff": -7,
+      "actual": "GO",
+      "optimal": "GO",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "CLEAR",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
       "id": "401873096:4018730963401",
       "capturedAt": "2026-12-04T03:41:02.151Z",
       "gameName": "KC @ LAR",
@@ -1967,27 +1988,6 @@
       "grade": "C",
       "modelWpaBurnPp": 2.203599222824204,
       "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873086:401873086690",
-      "capturedAt": "2026-11-30T02:22:14.690Z",
-      "gameName": "LV @ CLE",
-      "kickoff": "2026-11-30T01:20Z",
-      "offense": "CLE",
-      "defense": "LV",
-      "quarter": 1,
-      "clock": "3:24",
-      "ydstogo": 9,
-      "yardline100": 46,
-      "scoreDiff": 0,
-      "actual": "PUNT",
-      "optimal": "FG",
-      "grade": "A",
-      "modelWpaBurnPp": 0.2545281571950664,
-      "certainty": "TOSS-UP",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []
