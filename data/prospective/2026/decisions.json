@@ -239582,6 +239582,109 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873107:4018731072854",
+      "season": 2026,
+      "capturedAt": "2026-12-07T03:20:00.416Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873107",
+        "name": "HOU @ PIT",
+        "kickoff": "2026-12-07T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "23",
+        "abbreviation": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "defense": {
+        "id": "34",
+        "abbreviation": "HOU",
+        "name": "Houston Texans"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "2:11",
+        "secondsRemaining": 1031,
+        "ydstogo": 11,
+        "yardline100": 11,
+        "fieldPositionText": "HOU 11",
+        "scoreDiff": -3,
+        "scoreText": "PIT 7–10 HOU",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4827,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731072854",
+        "actual": "FG",
+        "situationText": "4th & Goal at HOU 11"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.025294098443128354,
+          "baselineWp": 0.4827,
+          "options": {
+            "GO": 0.40708049931708024,
+            "FG": 0.4323745977602086,
+            "PUNT": 0.36878083691301067
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.025294098443128354,
+          "baselineWp": 0.4827,
+          "options": {
+            "GO": 0.40708049931708024,
+            "FG": 0.4323745977602086,
+            "PUNT": 0.36878083691301067
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "ea0b4ca44a95490d5a2eae47a8a6aff7518e423c10285ba36cbe17d1b2c923e2"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873107:401873107296",
       "season": 2026,
       "capturedAt": "2026-12-07T01:42:47.082Z",
