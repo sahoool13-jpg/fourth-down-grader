@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-07T04:19:50.375Z",
+  "lastMaterialUpdateAt": "2026-12-08T01:42:25.900Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2308,
-    "gradable": 2307,
+    "archived": 2309,
+    "gradable": 2308,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2307/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2308/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,11 +42,11 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.1412782778996242,
-    "totalModelWpaBurnPp": 325.928987114433,
-    "exactCoachModelAgreement": 0.799306458604248,
-    "actualGoRate": 0.19895968790637192,
-    "modelGoRate": 0.24967490247074123
+    "meanModelWpaBurnPp": 0.14139487457440278,
+    "totalModelWpaBurnPp": 326.3393705177216,
+    "exactCoachModelAgreement": 0.7989601386481803,
+    "actualGoRate": 0.19887348353552858,
+    "modelGoRate": 0.25
   },
   "benchmarkPipeline": {
     "READY": 0,
@@ -54,7 +54,7 @@
     "GAME_NOT_FOUND": 159,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -464,6 +464,20 @@
       "endgameDecisions": 10
     },
     {
+      "team": "DAL",
+      "decisions": 69,
+      "gradable": 69,
+      "exactCoachModelAgreement": 0.855072463768116,
+      "totalModelWpaBurnPp": 3.508778903345601,
+      "meanModelWpaBurnPp": 0.050851868164429,
+      "costlyMistakes2Pp": 0,
+      "catastrophicMistakes5Pp": 0,
+      "actualGoRate": 0.2753623188405797,
+      "modelGoRate": 0.3188405797101449,
+      "aggressionDelta": -0.043478260869565216,
+      "endgameDecisions": 9
+    },
+    {
       "team": "TB",
       "decisions": 81,
       "gradable": 81,
@@ -476,20 +490,6 @@
       "modelGoRate": 0.2716049382716049,
       "aggressionDelta": -0.04938271604938271,
       "endgameDecisions": 13
-    },
-    {
-      "team": "DAL",
-      "decisions": 68,
-      "gradable": 68,
-      "exactCoachModelAgreement": 0.8676470588235294,
-      "totalModelWpaBurnPp": 3.098395500057023,
-      "meanModelWpaBurnPp": 0.04556463970672092,
-      "costlyMistakes2Pp": 0,
-      "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.27941176470588236,
-      "modelGoRate": 0.3088235294117647,
-      "aggressionDelta": -0.029411764705882353,
-      "endgameDecisions": 9
     },
     {
       "team": "TEN",
@@ -1144,6 +1144,27 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873108:401873108712",
+      "capturedAt": "2026-12-08T01:42:25.899Z",
+      "gameName": "DAL @ SEA",
+      "kickoff": "2026-12-08T01:15Z",
+      "offense": "DAL",
+      "defense": "SEA",
+      "quarter": 1,
+      "clock": "4:55",
+      "ydstogo": 1,
+      "yardline100": 11,
+      "scoreDiff": 0,
+      "actual": "FG",
+      "optimal": "GO",
+      "grade": "A",
+      "modelWpaBurnPp": 0.4103834032885778,
+      "certainty": "TOSS-UP",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873107:4018731073917",
       "capturedAt": "2026-12-07T04:19:15.988Z",
@@ -1969,27 +1990,6 @@
       "scoreDiff": -17,
       "actual": "PUNT",
       "optimal": "PUNT",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873104:4018731041989",
-      "capturedAt": "2026-12-06T22:40:36.921Z",
-      "gameName": "PHI @ ARI",
-      "kickoff": "2026-12-06T21:05Z",
-      "offense": "ARI",
-      "defense": "PHI",
-      "quarter": 2,
-      "clock": "0:15",
-      "ydstogo": 4,
-      "yardline100": 12,
-      "scoreDiff": -14,
-      "actual": "FG",
-      "optimal": "FG",
       "grade": "A+",
       "modelWpaBurnPp": 0,
       "certainty": "TOSS-UP",

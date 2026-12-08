@@ -240414,6 +240414,109 @@
       },
       "reference": null,
       "snapshotHash": "4d5197c57ff216e07212a0e96c26a8d0dd1930a74434aa9f66e07e9e0bf28b3e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873108:401873108712",
+      "season": 2026,
+      "capturedAt": "2026-12-08T01:42:25.899Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873108",
+        "name": "DAL @ SEA",
+        "kickoff": "2026-12-08T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "6",
+        "abbreviation": "DAL",
+        "name": "Dallas Cowboys"
+      },
+      "defense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "4:55",
+        "secondsRemaining": 2995,
+        "ydstogo": 1,
+        "yardline100": 11,
+        "fieldPositionText": "SEA 11",
+        "scoreDiff": 0,
+        "scoreText": "DAL 7–7 SEA",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.46630000000000005,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873108712",
+        "actual": "FG",
+        "situationText": "4th & 1 at SEA 11"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.004103834032885778,
+          "baselineWp": 0.46630000000000005,
+          "options": {
+            "GO": 0.44988812917666876,
+            "FG": 0.445784295143783,
+            "PUNT": 0.4066229107049659
+          },
+          "grade": "A",
+          "wpRegret": 0.004103834032885778,
+          "wpRegretPp": 0.4103834032885778,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.004103834032885778,
+          "baselineWp": 0.46630000000000005,
+          "options": {
+            "GO": 0.44988812917666876,
+            "FG": 0.445784295143783,
+            "PUNT": 0.4066229107049659
+          },
+          "grade": "A",
+          "wpRegret": 0.004103834032885778,
+          "wpRegretPp": 0.4103834032885778,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "f9a38fe4f466dab949c115f589a2675448060afdf3355449d867ff31453fb320"
     }
   ]
 }
