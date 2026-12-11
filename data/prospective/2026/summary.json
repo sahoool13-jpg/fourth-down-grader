@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-11T02:25:33.927Z",
+  "lastMaterialUpdateAt": "2026-12-11T02:46:23.203Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2323,
-    "gradable": 2322,
+    "archived": 2324,
+    "gradable": 2323,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2322/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2323/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14143277954250424,
+    "meanModelWpaBurnPp": 0.14137189586642052,
     "totalModelWpaBurnPp": 328.4069140976949,
-    "exactCoachModelAgreement": 0.797588285960379,
-    "actualGoRate": 0.19939707149009475,
-    "modelGoRate": 0.25193798449612403
+    "exactCoachModelAgreement": 0.7976754197158846,
+    "actualGoRate": 0.19931123547137322,
+    "modelGoRate": 0.25182953077916487
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 161,
+    "GAME_NOT_FOUND": 160,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -423,16 +423,16 @@
     },
     {
       "team": "MIN",
-      "decisions": 76,
-      "gradable": 76,
-      "exactCoachModelAgreement": 0.8552631578947368,
+      "decisions": 77,
+      "gradable": 77,
+      "exactCoachModelAgreement": 0.8571428571428571,
       "totalModelWpaBurnPp": 4.647870340452275,
-      "meanModelWpaBurnPp": 0.06115618869016152,
+      "meanModelWpaBurnPp": 0.06036195247340617,
       "costlyMistakes2Pp": 0,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.19736842105263158,
-      "modelGoRate": 0.25,
-      "aggressionDelta": -0.05263157894736842,
+      "actualGoRate": 0.19480519480519481,
+      "modelGoRate": 0.24675324675324675,
+      "aggressionDelta": -0.05194805194805195,
       "endgameDecisions": 10
     },
     {
@@ -1144,6 +1144,27 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873109:4018731091873",
+      "capturedAt": "2026-12-11T02:46:23.202Z",
+      "gameName": "MIN @ NE",
+      "kickoff": "2026-12-11T01:15Z",
+      "offense": "MIN",
+      "defense": "NE",
+      "quarter": 2,
+      "clock": "0:15",
+      "ydstogo": 5,
+      "yardline100": 72,
+      "scoreDiff": -3,
+      "actual": "PUNT",
+      "optimal": "PUNT",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873109:401873109896",
       "capturedAt": "2026-12-11T02:24:57.993Z",
@@ -1972,27 +1993,6 @@
       "grade": "A+",
       "modelWpaBurnPp": 0,
       "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873105:4018731052457",
-      "capturedAt": "2026-12-06T23:40:44.498Z",
-      "gameName": "BUF @ NE",
-      "kickoff": "2026-12-06T21:25Z",
-      "offense": "NE",
-      "defense": "BUF",
-      "quarter": 3,
-      "clock": "9:31",
-      "ydstogo": 8,
-      "yardline100": 36,
-      "scoreDiff": 10,
-      "actual": "FG",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "CLEAR",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []

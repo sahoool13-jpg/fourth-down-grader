@@ -241665,6 +241665,109 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873109:4018731091873",
+      "season": 2026,
+      "capturedAt": "2026-12-11T02:46:23.202Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873109",
+        "name": "MIN @ NE",
+        "kickoff": "2026-12-11T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "defense": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "0:15",
+        "secondsRemaining": 1815,
+        "ydstogo": 5,
+        "yardline100": 72,
+        "fieldPositionText": "MIN 28",
+        "scoreDiff": -3,
+        "scoreText": "MIN 0–3 NE",
+        "timeouts": 1,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.5371,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731091873",
+        "actual": "PUNT",
+        "situationText": "4th & 5 at MIN 28"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.0110125902528726,
+          "baselineWp": 0.5371,
+          "options": {
+            "GO": 0.5014616296492708,
+            "FG": null,
+            "PUNT": 0.5124742199021434
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.0110125902528726,
+          "baselineWp": 0.5371,
+          "options": {
+            "GO": 0.5014616296492708,
+            "FG": null,
+            "PUNT": 0.5124742199021434
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "88c32a99309e87031474abc94123fb8911e5805463b691d9e40f0543523fe02a"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873109:401873109289",
       "season": 2026,
       "capturedAt": "2026-12-11T01:47:15.688Z",
