@@ -242185,6 +242185,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873109:4018731092798",
+      "season": 2026,
+      "capturedAt": "2026-12-11T03:45:25.078Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873109",
+        "name": "MIN @ NE",
+        "kickoff": "2026-12-11T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "defense": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "3:11",
+        "secondsRemaining": 1091,
+        "ydstogo": 10,
+        "yardline100": 43,
+        "fieldPositionText": "NE 43",
+        "scoreDiff": 4,
+        "scoreText": "MIN 7–3 NE",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.7531,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731092798",
+        "actual": "PUNT",
+        "situationText": "4th & 10 at NE 43"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.011848099803257184,
+          "baselineWp": 0.7531,
+          "options": {
+            "GO": 0.7158497086272416,
+            "FG": 0.7285928257579344,
+            "PUNT": 0.7167447259546772
+          },
+          "grade": "B",
+          "wpRegret": 0.011848099803257184,
+          "wpRegretPp": 1.1848099803257184,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.011848099803257184,
+          "baselineWp": 0.7531,
+          "options": {
+            "GO": 0.7158497086272416,
+            "FG": 0.7285928257579344,
+            "PUNT": 0.7167447259546772
+          },
+          "grade": "B",
+          "wpRegret": 0.011848099803257184,
+          "wpRegretPp": 1.1848099803257184,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "b101c92ba38cadf07a6d262852d31d325c339259efe23ab16c9b1109b7da82da"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873109:4018731092883",
+      "season": 2026,
+      "capturedAt": "2026-12-11T03:45:25.173Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873109",
+        "name": "MIN @ NE",
+        "kickoff": "2026-12-11T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots"
+      },
+      "defense": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "1:45",
+        "secondsRemaining": 1005,
+        "ydstogo": 4,
+        "yardline100": 74,
+        "fieldPositionText": "NE 26",
+        "scoreDiff": -4,
+        "scoreText": "NE 3–7 MIN",
+        "timeouts": 3,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.2075,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731092883",
+        "actual": "PUNT",
+        "situationText": "4th & 4 at NE 26"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0025363456344782986,
+          "baselineWp": 0.2075,
+          "options": {
+            "GO": 0.17690112826171317,
+            "FG": null,
+            "PUNT": 0.17943747389619147
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0025363456344782986,
+          "baselineWp": 0.2075,
+          "options": {
+            "GO": 0.17690112826171317,
+            "FG": null,
+            "PUNT": 0.17943747389619147
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "fe482422be497e88ab612e75da086ab6e819f7ff18f4745bac43ad227e06f040"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873109:401873109289",
       "season": 2026,
       "capturedAt": "2026-12-11T01:47:15.688Z",
@@ -242286,6 +242492,212 @@
       },
       "reference": null,
       "snapshotHash": "55ac0cfe1f8735b6dae1b1180b44fb4642f5913ca032ad57f1729fda9e23f207"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873109:4018731093089",
+      "season": 2026,
+      "capturedAt": "2026-12-11T03:45:25.163Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873109",
+        "name": "MIN @ NE",
+        "kickoff": "2026-12-11T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots"
+      },
+      "defense": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "14:56",
+        "secondsRemaining": 896,
+        "ydstogo": 13,
+        "yardline100": 42,
+        "fieldPositionText": "MIN 42",
+        "scoreDiff": -4,
+        "scoreText": "NE 3–7 MIN",
+        "timeouts": 3,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.2398,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731093089",
+        "actual": "FG",
+        "situationText": "4th & 13 at MIN 42"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.014765037609740073,
+          "baselineWp": 0.2398,
+          "options": {
+            "GO": 0.19071636318477067,
+            "FG": 0.20548140079451074,
+            "PUNT": 0.19025319557088224
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.014765037609740073,
+          "baselineWp": 0.2398,
+          "options": {
+            "GO": 0.19071636318477067,
+            "FG": 0.20548140079451074,
+            "PUNT": 0.19025319557088224
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "a197683d8cdab509f5581ed266df375b92615e98a38c36238bad1345698a18bd"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873109:4018731093360",
+      "season": 2026,
+      "capturedAt": "2026-12-11T03:45:25.060Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873109",
+        "name": "MIN @ NE",
+        "kickoff": "2026-12-11T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "defense": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "11:03",
+        "secondsRemaining": 663,
+        "ydstogo": 5,
+        "yardline100": 39,
+        "fieldPositionText": "NE 39",
+        "scoreDiff": 1,
+        "scoreText": "MIN 7–6 NE",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.645,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731093360",
+        "actual": "FG",
+        "situationText": "4th & 5 at NE 39"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.015370141987423702,
+          "baselineWp": 0.645,
+          "options": {
+            "GO": 0.6017681036109921,
+            "FG": 0.6171382455984158,
+            "PUNT": 0.5846388283230276
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.015370141987423702,
+          "baselineWp": 0.645,
+          "options": {
+            "GO": 0.6017681036109921,
+            "FG": 0.6171382455984158,
+            "PUNT": 0.5846388283230276
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "6c3739bec648fc3409ad0c2987194c0e5eb27b737d395f98ac43467f341bbecf"
     },
     {
       "schemaVersion": 1,
