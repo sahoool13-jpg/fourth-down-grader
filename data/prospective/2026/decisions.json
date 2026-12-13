@@ -255733,6 +255733,315 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873118:4018731182580",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:15:56.783Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873118",
+        "name": "LAC @ LV",
+        "kickoff": "2026-12-13T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "defense": {
+        "id": "24",
+        "abbreviation": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "11:14",
+        "secondsRemaining": 1574,
+        "ydstogo": 10,
+        "yardline100": 16,
+        "fieldPositionText": "LAC 16",
+        "scoreDiff": -15,
+        "scoreText": "LV 6–21 LAC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.0952,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731182580",
+        "actual": "FG",
+        "situationText": "4th & 10 at LAC 16"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.006029615065393665,
+          "baselineWp": 0.0952,
+          "options": {
+            "GO": 0.07936760843563066,
+            "FG": 0.08539722350102433,
+            "PUNT": 0.07164725792061165
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.006029615065393665,
+          "baselineWp": 0.0952,
+          "options": {
+            "GO": 0.07936760843563066,
+            "FG": 0.08539722350102433,
+            "PUNT": 0.07164725792061165
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "967d1ac56328c23a32252959d5a6eb467794afb82d8966915b4f37fd05f1d8b6"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873118:4018731182701",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:15:56.809Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873118",
+        "name": "LAC @ LV",
+        "kickoff": "2026-12-13T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "24",
+        "abbreviation": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "defense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "9:13",
+        "secondsRemaining": 1453,
+        "ydstogo": 12,
+        "yardline100": 62,
+        "fieldPositionText": "LAC 38",
+        "scoreDiff": 12,
+        "scoreText": "LAC 21–9 LV",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.8854,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731182701",
+        "actual": "PUNT",
+        "situationText": "4th & 12 at LAC 38"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.010272214651206313,
+          "baselineWp": 0.8854,
+          "options": {
+            "GO": 0.8637587756691455,
+            "FG": null,
+            "PUNT": 0.8740309903203518
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.010272214651206313,
+          "baselineWp": 0.8854,
+          "options": {
+            "GO": 0.8637587756691455,
+            "FG": null,
+            "PUNT": 0.8740309903203518
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "e78e509320b4c7efe4f3ae4c52b55f8dba46eaef2a4a66925f76dbecdc7f5483"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873118:4018731182975",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:15:56.669Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873118",
+        "name": "LAC @ LV",
+        "kickoff": "2026-12-13T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "defense": {
+        "id": "24",
+        "abbreviation": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "3:53",
+        "secondsRemaining": 1133,
+        "ydstogo": 5,
+        "yardline100": 36,
+        "fieldPositionText": "LAC 36",
+        "scoreDiff": -12,
+        "scoreText": "LV 9–21 LAC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.1045,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731182975",
+        "actual": "FG",
+        "situationText": "4th & 5 at LAC 36"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0047568047229643445,
+          "baselineWp": 0.1045,
+          "options": {
+            "GO": 0.09104419888530027,
+            "FG": 0.09580100360826461,
+            "PUNT": 0.08346416945381602
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0047568047229643445,
+          "baselineWp": 0.1045,
+          "options": {
+            "GO": 0.09104419888530027,
+            "FG": 0.09580100360826461,
+            "PUNT": 0.08346416945381602
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "edbde3967633f99ff324cd58f006ee59f1225d06c8ba364174c0f3c79ccf18b9"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873118:401873118688",
       "season": 2026,
       "capturedAt": "2026-12-13T21:40:30.742Z",
@@ -257085,6 +257394,109 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873120:4018731202153",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:15:56.795Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873120",
+        "name": "LAR @ SF",
+        "kickoff": "2026-12-13T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "defense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "9:53",
+        "secondsRemaining": 1493,
+        "ydstogo": 5,
+        "yardline100": 55,
+        "fieldPositionText": "LAR 45",
+        "scoreDiff": -18,
+        "scoreText": "LAR 6–24 SF",
+        "timeouts": 3,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.032399999999999984,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731202153",
+        "actual": "PUNT",
+        "situationText": "4th & 5 at LAR 45"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.00006368622004188085,
+          "baselineWp": 0.032399999999999984,
+          "options": {
+            "GO": 0.0287659096162678,
+            "FG": null,
+            "PUNT": 0.02882959583630968
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.00006368622004188085,
+          "baselineWp": 0.032399999999999984,
+          "options": {
+            "GO": 0.0287659096162678,
+            "FG": null,
+            "PUNT": 0.02882959583630968
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "84de9c14d073ba6f6e3adc4713038f4ddab688912c905a67cb4161cf6ad4f20f"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873120:401873120223",
       "season": 2026,
       "capturedAt": "2026-12-13T21:40:30.920Z",
@@ -257186,6 +257598,109 @@
       },
       "reference": null,
       "snapshotHash": "5a82208d4b20572eb2eaa7c361c551d11da82c2c000a94dd58d5fad13664a79a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873120:4018731202248",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:15:56.784Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873120",
+        "name": "LAR @ SF",
+        "kickoff": "2026-12-13T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "defense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "8:50",
+        "secondsRemaining": 1430,
+        "ydstogo": 4,
+        "yardline100": 84,
+        "fieldPositionText": "SF 16",
+        "scoreDiff": 18,
+        "scoreText": "SF 24–6 LAR",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.9553,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731202248",
+        "actual": "PUNT",
+        "situationText": "4th & 4 at SF 16"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.00420044666254471,
+          "baselineWp": 0.9553,
+          "options": {
+            "GO": 0.946206180573766,
+            "FG": null,
+            "PUNT": 0.9504066272363108
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.00420044666254471,
+          "baselineWp": 0.9553,
+          "options": {
+            "GO": 0.946206180573766,
+            "FG": null,
+            "PUNT": 0.9504066272363108
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "8f7f9a733e780e134650f35fbc9a140f82bc2fd947824110bf665705c5c129de"
     },
     {
       "schemaVersion": 1,
