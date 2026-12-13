@@ -256045,6 +256045,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873118:4018731183428",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:40:49.133Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873118",
+        "name": "LAC @ LV",
+        "kickoff": "2026-12-13T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "defense": {
+        "id": "24",
+        "abbreviation": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "12:36",
+        "secondsRemaining": 756,
+        "ydstogo": 14,
+        "yardline100": 31,
+        "fieldPositionText": "LAC 31",
+        "scoreDiff": -15,
+        "scoreText": "LV 12–27 LAC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.0428,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731183428",
+        "actual": "FG",
+        "situationText": "4th & 14 at LAC 31"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.003332149521467726,
+          "baselineWp": 0.0428,
+          "options": {
+            "GO": 0.028934108781168203,
+            "FG": 0.03226625830263593,
+            "PUNT": 0.026529678432721124
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.003332149521467726,
+          "baselineWp": 0.0428,
+          "options": {
+            "GO": 0.028934108781168203,
+            "FG": 0.03226625830263593,
+            "PUNT": 0.026529678432721124
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "c1231233cbc83fcc0f883bf7a744116e8ea30da209efb4efd48a9b3f8a197467"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873118:4018731183667",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:40:49.215Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873118",
+        "name": "LAC @ LV",
+        "kickoff": "2026-12-13T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "24",
+        "abbreviation": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "defense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "6:53",
+        "secondsRemaining": 413,
+        "ydstogo": 20,
+        "yardline100": 47,
+        "fieldPositionText": "LV 47",
+        "scoreDiff": 15,
+        "scoreText": "LAC 27–12 LV",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.9912,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731183667",
+        "actual": "PUNT",
+        "situationText": "4th & 20 at LV 47"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0002602406569556237,
+          "baselineWp": 0.9912,
+          "options": {
+            "GO": 0.9874883888395415,
+            "FG": 0.9893015135057626,
+            "PUNT": 0.9890412728488069
+          },
+          "grade": "A+",
+          "wpRegret": 0.0002602406569556237,
+          "wpRegretPp": 0.02602406569556237,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0002602406569556237,
+          "baselineWp": 0.9912,
+          "options": {
+            "GO": 0.9874883888395415,
+            "FG": 0.9893015135057626,
+            "PUNT": 0.9890412728488069
+          },
+          "grade": "A+",
+          "wpRegret": 0.0002602406569556237,
+          "wpRegretPp": 0.02602406569556237,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "5daaf06d4f03e6b0df1911ddab1b0965fa4ad249b5a34110d6bd2e87f4c1ac80"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873118:401873118688",
       "season": 2026,
       "capturedAt": "2026-12-13T21:40:30.742Z",
@@ -257709,6 +257915,109 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873120:4018731202486",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:40:49.006Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873120",
+        "name": "LAR @ SF",
+        "kickoff": "2026-12-13T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "defense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "4:13",
+        "secondsRemaining": 1153,
+        "ydstogo": 18,
+        "yardline100": 31,
+        "fieldPositionText": "SF 31",
+        "scoreDiff": -18,
+        "scoreText": "LAR 6–24 SF",
+        "timeouts": 3,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.031200000000000006,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731202486",
+        "actual": "FG",
+        "situationText": "4th & 18 at SF 31"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.008435380106439884,
+          "baselineWp": 0.031200000000000006,
+          "options": {
+            "GO": 0.02396183545330216,
+            "FG": 0.032397215559742044,
+            "PUNT": 0.023879920400611536
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.008435380106439884,
+          "baselineWp": 0.031200000000000006,
+          "options": {
+            "GO": 0.02396183545330216,
+            "FG": 0.032397215559742044,
+            "PUNT": 0.023879920400611536
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "901ff4c27c2f6eb3e5150d7c5e382d547abfbfd9fdcb9194ab05a2974cc78e37"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873120:401873120421",
       "season": 2026,
       "capturedAt": "2026-12-13T22:15:39.581Z",
@@ -258434,6 +258743,315 @@
       },
       "reference": null,
       "snapshotHash": "a97856d1ac2159563c89806e113fc4eac532e3850570bc4a0f44c1c32be3c995"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873121:4018731212504",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:40:49.146Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873121",
+        "name": "NYG @ SEA",
+        "kickoff": "2026-12-13T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants"
+      },
+      "defense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "8:19",
+        "secondsRemaining": 1399,
+        "ydstogo": 18,
+        "yardline100": 82,
+        "fieldPositionText": "NYG 18",
+        "scoreDiff": -14,
+        "scoreText": "NYG 10–24 SEA",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.03469999999999995,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731212504",
+        "actual": "PUNT",
+        "situationText": "4th & 18 at NYG 18"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0052579715646327956,
+          "baselineWp": 0.03469999999999995,
+          "options": {
+            "GO": 0.025777824398071258,
+            "FG": null,
+            "PUNT": 0.031035795962704053
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0052579715646327956,
+          "baselineWp": 0.03469999999999995,
+          "options": {
+            "GO": 0.025777824398071258,
+            "FG": null,
+            "PUNT": 0.031035795962704053
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "799d55a3f87f0581785ea13985e1a1e5d5c7f70f413e5dab2e74f35e10cceb98"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873121:4018731212655",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:40:49.127Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873121",
+        "name": "NYG @ SEA",
+        "kickoff": "2026-12-13T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "defense": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "6:41",
+        "secondsRemaining": 1301,
+        "ydstogo": 19,
+        "yardline100": 69,
+        "fieldPositionText": "SEA 31",
+        "scoreDiff": 14,
+        "scoreText": "SEA 24–10 NYG",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.9505,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731212655",
+        "actual": "PUNT",
+        "situationText": "4th & 19 at SEA 31"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.00866791187676974,
+          "baselineWp": 0.9505,
+          "options": {
+            "GO": 0.9362595470585763,
+            "FG": null,
+            "PUNT": 0.944927458935346
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.00866791187676974,
+          "baselineWp": 0.9505,
+          "options": {
+            "GO": 0.9362595470585763,
+            "FG": null,
+            "PUNT": 0.944927458935346
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "a8975951544e36239c719679788ebf9838801917afabbafebce72eb688853123"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873121:4018731212748",
+      "season": 2026,
+      "capturedAt": "2026-12-13T23:40:49.138Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873121",
+        "name": "NYG @ SEA",
+        "kickoff": "2026-12-13T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants"
+      },
+      "defense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "5:40",
+        "secondsRemaining": 1240,
+        "ydstogo": 20,
+        "yardline100": 85,
+        "fieldPositionText": "NYG 15",
+        "scoreDiff": -14,
+        "scoreText": "NYG 10–24 SEA",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.030200000000000005,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731212748",
+        "actual": "PUNT",
+        "situationText": "4th & 20 at NYG 15"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0052844554700394,
+          "baselineWp": 0.030200000000000005,
+          "options": {
+            "GO": 0.02146025882302195,
+            "FG": null,
+            "PUNT": 0.02674471429306135
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0052844554700394,
+          "baselineWp": 0.030200000000000005,
+          "options": {
+            "GO": 0.02146025882302195,
+            "FG": null,
+            "PUNT": 0.02674471429306135
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "ff9b4e08cb1817dfd16a24430d770f00eb97fe04ab880d8e006102daaa253e6e"
     }
   ]
 }
