@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-14T00:44:46.362Z",
+  "lastMaterialUpdateAt": "2026-12-14T01:48:27.803Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2496,
-    "gradable": 2495,
+    "archived": 2497,
+    "gradable": 2496,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2495/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2496/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,11 +42,11 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14344739927495714,
+    "meanModelWpaBurnPp": 0.1433899283617861,
     "totalModelWpaBurnPp": 357.9012611910181,
-    "exactCoachModelAgreement": 0.793186372745491,
-    "actualGoRate": 0.20080160320641283,
-    "modelGoRate": 0.25250501002004005
+    "exactCoachModelAgreement": 0.7932692307692307,
+    "actualGoRate": 0.20072115384615385,
+    "modelGoRate": 0.25240384615384615
   },
   "benchmarkPipeline": {
     "READY": 0,
@@ -54,7 +54,7 @@
     "GAME_NOT_FOUND": 173,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -311,16 +311,16 @@
     },
     {
       "team": "GB",
-      "decisions": 66,
-      "gradable": 66,
-      "exactCoachModelAgreement": 0.7727272727272727,
+      "decisions": 67,
+      "gradable": 67,
+      "exactCoachModelAgreement": 0.7761194029850746,
       "totalModelWpaBurnPp": 9.119019044801455,
-      "meanModelWpaBurnPp": 0.13816695522426448,
+      "meanModelWpaBurnPp": 0.13610476186270828,
       "costlyMistakes2Pp": 1,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.21212121212121213,
-      "modelGoRate": 0.16666666666666666,
-      "aggressionDelta": 0.045454545454545456,
+      "actualGoRate": 0.208955223880597,
+      "modelGoRate": 0.16417910447761194,
+      "aggressionDelta": 0.04477611940298507,
       "endgameDecisions": 10
     },
     {
@@ -1144,6 +1144,27 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873122:401873122222",
+      "capturedAt": "2026-12-14T01:48:27.801Z",
+      "gameName": "BUF @ GB",
+      "kickoff": "2026-12-14T01:20Z",
+      "offense": "GB",
+      "defense": "BUF",
+      "quarter": 1,
+      "clock": "12:51",
+      "ydstogo": 4,
+      "yardline100": 15,
+      "scoreDiff": 0,
+      "actual": "FG",
+      "optimal": "FG",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873121:4018731213903",
       "capturedAt": "2026-12-14T00:44:09.742Z",
@@ -1976,27 +1997,6 @@
       "optimal": "PUNT",
       "grade": "A+",
       "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873117:4018731174119",
-      "capturedAt": "2026-12-13T21:15:32.857Z",
-      "gameName": "TEN @ DET",
-      "kickoff": "2026-12-13T18:00Z",
-      "offense": "DET",
-      "defense": "TEN",
-      "quarter": 4,
-      "clock": "3:57",
-      "ydstogo": 3,
-      "yardline100": 4,
-      "scoreDiff": 14,
-      "actual": "GO",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0.03511870322338018,
       "certainty": "TOSS-UP",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
