@@ -261255,6 +261255,315 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873123:4018731232882",
+      "season": 2026,
+      "capturedAt": "2026-12-15T03:45:36.914Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873123",
+        "name": "PIT @ JAX",
+        "kickoff": "2026-12-15T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "defense": {
+        "id": "23",
+        "abbreviation": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "0:52",
+        "secondsRemaining": 952,
+        "ydstogo": 4,
+        "yardline100": 4,
+        "fieldPositionText": "PIT 4",
+        "scoreDiff": 8,
+        "scoreText": "JAX 17–9 PIT",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.9027,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731232882",
+        "actual": "FG",
+        "situationText": "4th & Goal at PIT 4"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.010373224718673857,
+          "baselineWp": 0.9027,
+          "options": {
+            "GO": 0.8881002901475844,
+            "FG": 0.8984735148662583,
+            "PUNT": 0.8435483302176621
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.010373224718673857,
+          "baselineWp": 0.9027,
+          "options": {
+            "GO": 0.8881002901475844,
+            "FG": 0.8984735148662583,
+            "PUNT": 0.8435483302176621
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "d20968066096b87d159605e89e7a3c36b29a9f2e3c611c8a36335d4c93799142"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873123:4018731233094",
+      "season": 2026,
+      "capturedAt": "2026-12-15T03:45:36.925Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873123",
+        "name": "PIT @ JAX",
+        "kickoff": "2026-12-15T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "23",
+        "abbreviation": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "defense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "12:46",
+        "secondsRemaining": 766,
+        "ydstogo": 3,
+        "yardline100": 53,
+        "fieldPositionText": "PIT 47",
+        "scoreDiff": -11,
+        "scoreText": "PIT 9–20 JAX",
+        "timeouts": 3,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.06579999999999997,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731233094",
+        "actual": "GO",
+        "situationText": "4th & 3 at PIT 47"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.007165786590142234,
+          "baselineWp": 0.06579999999999997,
+          "options": {
+            "GO": 0.054021256952167744,
+            "FG": null,
+            "PUNT": 0.04685547036202551
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.007165786590142234,
+          "baselineWp": 0.06579999999999997,
+          "options": {
+            "GO": 0.054021256952167744,
+            "FG": null,
+            "PUNT": 0.04685547036202551
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "308ff5df65ebac133e8af7a1a489bbcb39df1fe206a6601c6fa54620bd18a72b"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873123:4018731233200",
+      "season": 2026,
+      "capturedAt": "2026-12-15T03:45:37.104Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873123",
+        "name": "PIT @ JAX",
+        "kickoff": "2026-12-15T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "defense": {
+        "id": "23",
+        "abbreviation": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "11:47",
+        "secondsRemaining": 707,
+        "ydstogo": 6,
+        "yardline100": 42,
+        "fieldPositionText": "PIT 42",
+        "scoreDiff": 11,
+        "scoreText": "JAX 20–9 PIT",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.9392,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731233200",
+        "actual": "PUNT",
+        "situationText": "4th & 6 at PIT 42"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0022738804789754763,
+          "baselineWp": 0.9392,
+          "options": {
+            "GO": 0.9274641027801499,
+            "FG": 0.9297379832591254,
+            "PUNT": 0.9253155151800665
+          },
+          "grade": "A",
+          "wpRegret": 0.004422468079058883,
+          "wpRegretPp": 0.44224680790588833,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0022738804789754763,
+          "baselineWp": 0.9392,
+          "options": {
+            "GO": 0.9274641027801499,
+            "FG": 0.9297379832591254,
+            "PUNT": 0.9253155151800665
+          },
+          "grade": "A",
+          "wpRegret": 0.004422468079058883,
+          "wpRegretPp": 0.44224680790588833,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "b32a5fff6e5f5f29a8167f6469b8445c6ad6c3cd52f0fb10b68a498355a94932"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873123:401873123636",
       "season": 2026,
       "capturedAt": "2026-12-15T01:46:58.441Z",
