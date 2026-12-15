@@ -261047,6 +261047,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873123:4018731232443",
+      "season": 2026,
+      "capturedAt": "2026-12-15T03:21:28.044Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873123",
+        "name": "PIT @ JAX",
+        "kickoff": "2026-12-15T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "23",
+        "abbreviation": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "defense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "10:49",
+        "secondsRemaining": 1549,
+        "ydstogo": 5,
+        "yardline100": 36,
+        "fieldPositionText": "JAX 36",
+        "scoreDiff": -11,
+        "scoreText": "PIT 6–17 JAX",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.1199,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731232443",
+        "actual": "FG",
+        "situationText": "4th & 5 at JAX 36"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.006218660524733299,
+          "baselineWp": 0.1199,
+          "options": {
+            "GO": 0.10739086469136616,
+            "FG": 0.11360952521609946,
+            "PUNT": 0.10098686650689843
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.006218660524733299,
+          "baselineWp": 0.1199,
+          "options": {
+            "GO": 0.10739086469136616,
+            "FG": 0.11360952521609946,
+            "PUNT": 0.10098686650689843
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "f712de7dcbd528741487209a7c665b17b3e623b0d0c10250625a17391ab98502"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873123:4018731232715",
+      "season": 2026,
+      "capturedAt": "2026-12-15T03:21:28.063Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873123",
+        "name": "PIT @ JAX",
+        "kickoff": "2026-12-15T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "defense": {
+        "id": "23",
+        "abbreviation": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "5:46",
+        "secondsRemaining": 1246,
+        "ydstogo": 1,
+        "yardline100": 24,
+        "fieldPositionText": "PIT 24",
+        "scoreDiff": 8,
+        "scoreText": "JAX 17–9 PIT",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.8798,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731232715",
+        "actual": "GO",
+        "situationText": "4th & 1 at PIT 24"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0008071967344607245,
+          "baselineWp": 0.8798,
+          "options": {
+            "GO": 0.8693542973894683,
+            "FG": 0.8685471006550076,
+            "PUNT": 0.8467926324504688
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0008071967344607245,
+          "baselineWp": 0.8798,
+          "options": {
+            "GO": 0.8693542973894683,
+            "FG": 0.8685471006550076,
+            "PUNT": 0.8467926324504688
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "be226b40b3c7ac1aa2e4f0fb8397ef60d009a9eee150880a4eff033c66007ca4"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873123:401873123636",
       "season": 2026,
       "capturedAt": "2026-12-15T01:46:58.441Z",
