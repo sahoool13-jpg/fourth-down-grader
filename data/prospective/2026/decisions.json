@@ -264589,6 +264589,216 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873125:4018731253599",
+      "season": 2026,
+      "capturedAt": "2026-12-20T01:14:42.928Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873125",
+        "name": "SEA @ PHI",
+        "kickoff": "2026-12-19T22:00Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "defense": {
+        "id": "21",
+        "abbreviation": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "1:14",
+        "secondsRemaining": 74,
+        "ydstogo": 7,
+        "yardline100": 7,
+        "fieldPositionText": "PHI 7",
+        "scoreDiff": 5,
+        "scoreText": "SEA 22–17 PHI",
+        "timeouts": 1,
+        "opponentTimeouts": 0,
+        "baselineWp": 0.9927,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731253599",
+        "actual": "FG",
+        "situationText": "4th & Goal at PHI 7"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0004176153825858897,
+          "baselineWp": 0.9927,
+          "options": {
+            "GO": 0.9865230305226353,
+            "FG": 0.9869406459052212,
+            "PUNT": 0.9796615469883763
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.7777777777777778,
+          "endgameActive": true,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0004176153825858897,
+          "baselineWp": 0.9927,
+          "options": {
+            "GO": 0.9865230305226353,
+            "FG": 0.9869406459052212,
+            "PUNT": 0.9796615469883763
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "cd37f1b74c9b92432e9c3be3a5b610d945971c7c96402ab9c7d37f47d36bf287"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873125:4018731253822",
+      "season": 2026,
+      "capturedAt": "2026-12-20T01:14:42.929Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873125",
+        "name": "SEA @ PHI",
+        "kickoff": "2026-12-19T22:00Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "21",
+        "abbreviation": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "defense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "0:14",
+        "secondsRemaining": 14,
+        "ydstogo": 8,
+        "yardline100": 39,
+        "fieldPositionText": "SEA 39",
+        "scoreDiff": -8,
+        "scoreText": "PHI 17–25 SEA",
+        "timeouts": 0,
+        "opponentTimeouts": 0,
+        "baselineWp": 0.0114,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731253822",
+        "actual": "GO",
+        "situationText": "4th & 8 at SEA 39"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.005588983104106663,
+          "baselineWp": 0.0114,
+          "options": {
+            "GO": 0.007674836344263284,
+            "FG": 0.00208585324015662,
+            "PUNT": 0.001578726028340022
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": true,
+          "endgameTags": [
+            "TRAILING_PUNT_SCARCITY",
+            "FG_DOES_NOT_TIE_OR_LEAD",
+            "MUST_TD_PATH"
+          ],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0007111093700819509,
+          "baselineWp": 0.0114,
+          "options": {
+            "GO": 0.00630489649653875,
+            "FG": 0.005593787126456799,
+            "PUNT": 0.003284807235786098
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "9604b6695438e0685f6e53ef73f82ef9470b83e24ab8f4eafa1ae12f8205eeca"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873125:401873125560",
       "season": 2026,
       "capturedAt": "2026-12-19T22:40:34.422Z",
