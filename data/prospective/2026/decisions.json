@@ -265529,6 +265529,315 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873126:4018731262536",
+      "season": 2026,
+      "capturedAt": "2026-12-20T03:40:52.094Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873126",
+        "name": "CHI @ BUF",
+        "kickoff": "2026-12-20T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears"
+      },
+      "defense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "7:09",
+        "secondsRemaining": 1329,
+        "ydstogo": 2,
+        "yardline100": 59,
+        "fieldPositionText": "CHI 41",
+        "scoreDiff": 5,
+        "scoreText": "CHI 14–9 BUF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.6053,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731262536",
+        "actual": "PUNT",
+        "situationText": "4th & 2 at CHI 41"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0007113145540615928,
+          "baselineWp": 0.6053,
+          "options": {
+            "GO": 0.5782548688360841,
+            "FG": null,
+            "PUNT": 0.5775435542820225
+          },
+          "grade": "A",
+          "wpRegret": 0.0007113145540615928,
+          "wpRegretPp": 0.07113145540615928,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0007113145540615928,
+          "baselineWp": 0.6053,
+          "options": {
+            "GO": 0.5782548688360841,
+            "FG": null,
+            "PUNT": 0.5775435542820225
+          },
+          "grade": "A",
+          "wpRegret": 0.0007113145540615928,
+          "wpRegretPp": 0.07113145540615928,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "70826d1adee51ea77b84f69022a342c0e9bd79495c68672a758a2cfb895ab77e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873126:4018731262849",
+      "season": 2026,
+      "capturedAt": "2026-12-20T03:40:52.110Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873126",
+        "name": "CHI @ BUF",
+        "kickoff": "2026-12-20T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "defense": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "1:13",
+        "secondsRemaining": 973,
+        "ydstogo": 3,
+        "yardline100": 4,
+        "fieldPositionText": "CHI 4",
+        "scoreDiff": -5,
+        "scoreText": "BUF 9–14 CHI",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4443,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731262849",
+        "actual": "GO",
+        "situationText": "4th & 3 at CHI 4"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "CLEAR",
+          "edge": 0.03821565635726726,
+          "baselineWp": 0.4443,
+          "options": {
+            "GO": 0.39570274400235056,
+            "FG": 0.3574870876450833,
+            "PUNT": 0.3048112536472433
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "CLEAR",
+          "edge": 0.03821565635726726,
+          "baselineWp": 0.4443,
+          "options": {
+            "GO": 0.39570274400235056,
+            "FG": 0.3574870876450833,
+            "PUNT": 0.3048112536472433
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "0688b10996f1efec0a926c7585130f04d0debec1b0a4d20c0b3a95b317de5f7e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873126:4018731263065",
+      "season": 2026,
+      "capturedAt": "2026-12-20T03:40:52.336Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873126",
+        "name": "CHI @ BUF",
+        "kickoff": "2026-12-20T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears"
+      },
+      "defense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "14:04",
+        "secondsRemaining": 844,
+        "ydstogo": 14,
+        "yardline100": 75,
+        "fieldPositionText": "CHI 25",
+        "scoreDiff": -3,
+        "scoreText": "CHI 14–17 BUF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.27490000000000003,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731263065",
+        "actual": "PUNT",
+        "situationText": "4th & 14 at CHI 25"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "CLEAR",
+          "edge": 0.02629991883321936,
+          "baselineWp": 0.27490000000000003,
+          "options": {
+            "GO": 0.20301084443623482,
+            "FG": null,
+            "PUNT": 0.22931076326945418
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "CLEAR",
+          "edge": 0.02629991883321936,
+          "baselineWp": 0.27490000000000003,
+          "options": {
+            "GO": 0.20301084443623482,
+            "FG": null,
+            "PUNT": 0.22931076326945418
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "c1c330c449570588b936d79b9f3504f2af76f4d8a6ef7bd186a6773aa2420f33"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873126:401873126350",
       "season": 2026,
       "capturedAt": "2026-12-20T01:42:06.828Z",
