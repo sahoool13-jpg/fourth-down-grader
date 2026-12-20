@@ -264905,6 +264905,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873126:4018731261071",
+      "season": 2026,
+      "capturedAt": "2026-12-20T02:17:02.403Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873126",
+        "name": "CHI @ BUF",
+        "kickoff": "2026-12-20T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears"
+      },
+      "defense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "15:00",
+        "secondsRemaining": 2700,
+        "ydstogo": 2,
+        "yardline100": 34,
+        "fieldPositionText": "BUF 34",
+        "scoreDiff": 8,
+        "scoreText": "CHI 14–6 BUF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.6535,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731261071",
+        "actual": "GO",
+        "situationText": "4th & 2 at BUF 34"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.00973921539978162,
+          "baselineWp": 0.6535,
+          "options": {
+            "GO": 0.6353223669212777,
+            "FG": 0.6450615823210594,
+            "PUNT": 0.6197026857323148
+          },
+          "grade": "B",
+          "wpRegret": 0.00973921539978162,
+          "wpRegretPp": 0.973921539978162,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.00973921539978162,
+          "baselineWp": 0.6535,
+          "options": {
+            "GO": 0.6353223669212777,
+            "FG": 0.6450615823210594,
+            "PUNT": 0.6197026857323148
+          },
+          "grade": "B",
+          "wpRegret": 0.00973921539978162,
+          "wpRegretPp": 0.973921539978162,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "29e77db681ac9dbf817e45dd1edd5dd148f9754a3f62d362264a18cbed1dda13"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873126:4018731261291",
+      "season": 2026,
+      "capturedAt": "2026-12-20T02:17:02.428Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873126",
+        "name": "CHI @ BUF",
+        "kickoff": "2026-12-20T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "defense": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "10:43",
+        "secondsRemaining": 2443,
+        "ydstogo": 19,
+        "yardline100": 19,
+        "fieldPositionText": "CHI 19",
+        "scoreDiff": -8,
+        "scoreText": "BUF 6–14 CHI",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4105,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731261291",
+        "actual": "FG",
+        "situationText": "4th & Goal at CHI 19"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.032141789330233095,
+          "baselineWp": 0.4105,
+          "options": {
+            "GO": 0.3628910094007947,
+            "FG": 0.3950327987310278,
+            "PUNT": 0.35727070164075153
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.032141789330233095,
+          "baselineWp": 0.4105,
+          "options": {
+            "GO": 0.3628910094007947,
+            "FG": 0.3950327987310278,
+            "PUNT": 0.35727070164075153
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "dc82e7aac2e9b18b7e0ce1098c80959210b3eb18384a828da1c5ea0e13a107f4"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873126:401873126350",
       "season": 2026,
       "capturedAt": "2026-12-20T01:42:06.828Z",
