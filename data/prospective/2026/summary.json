@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-20T02:17:41.493Z",
+  "lastMaterialUpdateAt": "2026-12-20T02:40:37.702Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2546,
-    "gradable": 2545,
+    "archived": 2548,
+    "gradable": 2547,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2545/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2547/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14187031797953656,
-    "totalModelWpaBurnPp": 361.0599592579205,
-    "exactCoachModelAgreement": 0.794106090373281,
-    "actualGoRate": 0.20235756385068762,
-    "modelGoRate": 0.25265225933202357
+    "meanModelWpaBurnPp": 0.14240465035982294,
+    "totalModelWpaBurnPp": 362.70464446646906,
+    "exactCoachModelAgreement": 0.7938751472320377,
+    "actualGoRate": 0.2021986650961916,
+    "modelGoRate": 0.2524538672948567
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 178,
+    "GAME_NOT_FOUND": 177,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -171,16 +171,16 @@
     },
     {
       "team": "BUF",
-      "decisions": 67,
-      "gradable": 67,
-      "exactCoachModelAgreement": 0.7910447761194029,
+      "decisions": 68,
+      "gradable": 68,
+      "exactCoachModelAgreement": 0.7941176470588235,
       "totalModelWpaBurnPp": 13.346932103883256,
-      "meanModelWpaBurnPp": 0.19920794184900384,
+      "meanModelWpaBurnPp": 0.19627841329240084,
       "costlyMistakes2Pp": 1,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.22388059701492538,
-      "modelGoRate": 0.19402985074626866,
-      "aggressionDelta": 0.029850746268656716,
+      "actualGoRate": 0.22058823529411764,
+      "modelGoRate": 0.19117647058823528,
+      "aggressionDelta": 0.029411764705882353,
       "endgameDecisions": 6
     },
     {
@@ -282,6 +282,20 @@
       "endgameDecisions": 13
     },
     {
+      "team": "CHI",
+      "decisions": 80,
+      "gradable": 80,
+      "exactCoachModelAgreement": 0.8,
+      "totalModelWpaBurnPp": 10.498529045330377,
+      "meanModelWpaBurnPp": 0.13123161306662973,
+      "costlyMistakes2Pp": 1,
+      "catastrophicMistakes5Pp": 0,
+      "actualGoRate": 0.25,
+      "modelGoRate": 0.2,
+      "aggressionDelta": 0.05,
+      "endgameDecisions": 8
+    },
+    {
       "team": "NYJ",
       "decisions": 84,
       "gradable": 84,
@@ -336,20 +350,6 @@
       "modelGoRate": 0.375,
       "aggressionDelta": -0.11458333333333333,
       "endgameDecisions": 13
-    },
-    {
-      "team": "CHI",
-      "decisions": 79,
-      "gradable": 79,
-      "exactCoachModelAgreement": 0.810126582278481,
-      "totalModelWpaBurnPp": 8.85384383678182,
-      "meanModelWpaBurnPp": 0.1120739726174914,
-      "costlyMistakes2Pp": 1,
-      "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.25316455696202533,
-      "modelGoRate": 0.20253164556962025,
-      "aggressionDelta": 0.05063291139240506,
-      "endgameDecisions": 8
     },
     {
       "team": "WSH",
@@ -1144,6 +1144,48 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873126:4018731261602",
+      "capturedAt": "2026-12-20T02:40:37.701Z",
+      "gameName": "CHI @ BUF",
+      "kickoff": "2026-12-20T01:20Z",
+      "offense": "BUF",
+      "defense": "CHI",
+      "quarter": 2,
+      "clock": "5:30",
+      "ydstogo": 6,
+      "yardline100": 55,
+      "scoreDiff": -5,
+      "actual": "PUNT",
+      "optimal": "PUNT",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "TOSS-UP",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
+      "id": "401873126:4018731261486",
+      "capturedAt": "2026-12-20T02:40:37.435Z",
+      "gameName": "CHI @ BUF",
+      "kickoff": "2026-12-20T01:20Z",
+      "offense": "CHI",
+      "defense": "BUF",
+      "quarter": 2,
+      "clock": "8:29",
+      "ydstogo": 15,
+      "yardline100": 42,
+      "scoreDiff": 5,
+      "actual": "PUNT",
+      "optimal": "FG",
+      "grade": "C",
+      "modelWpaBurnPp": 1.6446852085485575,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873126:4018731261291",
       "capturedAt": "2026-12-20T02:17:02.428Z",
@@ -1945,48 +1987,6 @@
       "scoreDiff": -11,
       "actual": "FG",
       "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873123:4018731231311",
-      "capturedAt": "2026-12-15T02:23:58.495Z",
-      "gameName": "PIT @ JAX",
-      "kickoff": "2026-12-15T01:15Z",
-      "offense": "PIT",
-      "defense": "JAX",
-      "quarter": 2,
-      "clock": "12:01",
-      "ydstogo": 8,
-      "yardline100": 18,
-      "scoreDiff": 0,
-      "actual": "FG",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873123:4018731231678",
-      "capturedAt": "2026-12-15T02:23:58.494Z",
-      "gameName": "PIT @ JAX",
-      "kickoff": "2026-12-15T01:15Z",
-      "offense": "PIT",
-      "defense": "JAX",
-      "quarter": 2,
-      "clock": "5:55",
-      "ydstogo": 6,
-      "yardline100": 61,
-      "scoreDiff": -4,
-      "actual": "PUNT",
-      "optimal": "PUNT",
       "grade": "A+",
       "modelWpaBurnPp": 0,
       "certainty": "TOSS-UP",
