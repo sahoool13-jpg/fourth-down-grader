@@ -285217,6 +285217,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873139:4018731392360",
+      "season": 2026,
+      "capturedAt": "2026-12-22T03:17:03.322Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873139",
+        "name": "NE @ KC",
+        "kickoff": "2026-12-22T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "13:12",
+        "secondsRemaining": 1692,
+        "ydstogo": 15,
+        "yardline100": 70,
+        "fieldPositionText": "NE 30",
+        "scoreDiff": -1,
+        "scoreText": "NE 13–14 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.1866,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731392360",
+        "actual": "PUNT",
+        "situationText": "4th & 15 at NE 30"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.016688743039618398,
+          "baselineWp": 0.1866,
+          "options": {
+            "GO": 0.15490800554394696,
+            "FG": null,
+            "PUNT": 0.17159674858356536
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.016688743039618398,
+          "baselineWp": 0.1866,
+          "options": {
+            "GO": 0.15490800554394696,
+            "FG": null,
+            "PUNT": 0.17159674858356536
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "cf52054e76bed68f9f41d1f6005625bca8ecd3aa6d5668d37872f5b8abc37f4a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873139:4018731392728",
+      "season": 2026,
+      "capturedAt": "2026-12-22T03:17:03.176Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873139",
+        "name": "NE @ KC",
+        "kickoff": "2026-12-22T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "6:09",
+        "secondsRemaining": 1269,
+        "ydstogo": 3,
+        "yardline100": 9,
+        "fieldPositionText": "NE 9",
+        "scoreDiff": 1,
+        "scoreText": "KC 14–13 NE",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.8245,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731392728",
+        "actual": "FG",
+        "situationText": "4th & 3 at NE 9"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.003174260580346422,
+          "baselineWp": 0.8245,
+          "options": {
+            "GO": 0.796966886963783,
+            "FG": 0.7937926263834366,
+            "PUNT": 0.7568292244040173
+          },
+          "grade": "A",
+          "wpRegret": 0.003174260580346422,
+          "wpRegretPp": 0.3174260580346422,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.003174260580346422,
+          "baselineWp": 0.8245,
+          "options": {
+            "GO": 0.796966886963783,
+            "FG": 0.7937926263834366,
+            "PUNT": 0.7568292244040173
+          },
+          "grade": "A",
+          "wpRegret": 0.003174260580346422,
+          "wpRegretPp": 0.3174260580346422,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "25e4b806a6f9ce7a8b99c0bbefea65f600d08eafadf2a1892ea044cca39e4b03"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873139:401873139329",
       "season": 2026,
       "capturedAt": "2026-12-22T01:41:39.176Z",
