@@ -286890,6 +286890,315 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873140:4018731401621",
+      "season": 2026,
+      "capturedAt": "2026-12-25T02:40:36.585Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873140",
+        "name": "HOU @ PHI",
+        "kickoff": "2026-12-25T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "21",
+        "abbreviation": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "defense": {
+        "id": "34",
+        "abbreviation": "HOU",
+        "name": "Houston Texans"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "3:03",
+        "secondsRemaining": 1983,
+        "ydstogo": 1,
+        "yardline100": 51,
+        "fieldPositionText": "PHI 49",
+        "scoreDiff": 0,
+        "scoreText": "PHI 7–7 HOU",
+        "timeouts": 2,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.3031,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731401621",
+        "actual": "GO",
+        "situationText": "4th & 1 at PHI 49"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.011119974552504075,
+          "baselineWp": 0.3031,
+          "options": {
+            "GO": 0.29123787435548343,
+            "FG": 0.26772155612859944,
+            "PUNT": 0.28011789980297935
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.011119974552504075,
+          "baselineWp": 0.3031,
+          "options": {
+            "GO": 0.29123787435548343,
+            "FG": 0.26772155612859944,
+            "PUNT": 0.28011789980297935
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "89b8dcfa0502e6da69746c03d0129cab7e0da1aa844d6a333d3e01b8f317917a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873140:4018731401804",
+      "season": 2026,
+      "capturedAt": "2026-12-25T02:40:36.607Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873140",
+        "name": "HOU @ PHI",
+        "kickoff": "2026-12-25T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "34",
+        "abbreviation": "HOU",
+        "name": "Houston Texans"
+      },
+      "defense": {
+        "id": "21",
+        "abbreviation": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "1:40",
+        "secondsRemaining": 1900,
+        "ydstogo": 15,
+        "yardline100": 39,
+        "fieldPositionText": "PHI 39",
+        "scoreDiff": 0,
+        "scoreText": "HOU 7–7 PHI",
+        "timeouts": 3,
+        "opponentTimeouts": 1,
+        "baselineWp": 0.6799999999999999,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731401804",
+        "actual": "PUNT",
+        "situationText": "4th & 15 at PHI 39"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.022912643402231758,
+          "baselineWp": 0.6799999999999999,
+          "options": {
+            "GO": 0.6390093797074993,
+            "FG": 0.6672199150053597,
+            "PUNT": 0.644307271603128
+          },
+          "grade": "C",
+          "wpRegret": 0.022912643402231758,
+          "wpRegretPp": 2.291264340223176,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.022912643402231758,
+          "baselineWp": 0.6799999999999999,
+          "options": {
+            "GO": 0.6390093797074993,
+            "FG": 0.6672199150053597,
+            "PUNT": 0.644307271603128
+          },
+          "grade": "C",
+          "wpRegret": 0.022912643402231758,
+          "wpRegretPp": 2.291264340223176,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "9c63cad04d770d6b601cd601a08782bdd576eab14ea00961652b56095751ec65"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873140:4018731401919",
+      "season": 2026,
+      "capturedAt": "2026-12-25T02:40:36.610Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873140",
+        "name": "HOU @ PHI",
+        "kickoff": "2026-12-25T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "21",
+        "abbreviation": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "defense": {
+        "id": "34",
+        "abbreviation": "HOU",
+        "name": "Houston Texans"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "1:17",
+        "secondsRemaining": 1877,
+        "ydstogo": 3,
+        "yardline100": 87,
+        "fieldPositionText": "PHI 13",
+        "scoreDiff": 0,
+        "scoreText": "PHI 7–7 HOU",
+        "timeouts": 1,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.2614,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731401919",
+        "actual": "PUNT",
+        "situationText": "4th & 3 at PHI 13"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.01011946325308255,
+          "baselineWp": 0.2614,
+          "options": {
+            "GO": 0.23229353309861894,
+            "FG": null,
+            "PUNT": 0.2424129963517015
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.01011946325308255,
+          "baselineWp": 0.2614,
+          "options": {
+            "GO": 0.23229353309861894,
+            "FG": null,
+            "PUNT": 0.2424129963517015
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "a5a24883887021d01d66f5b0939965dae11e624913120bff339a29b01705738a"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873140:401873140316",
       "season": 2026,
       "capturedAt": "2026-12-25T01:41:46.993Z",
