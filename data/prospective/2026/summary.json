@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-25T20:41:11.579Z",
+  "lastMaterialUpdateAt": "2026-12-25T21:12:24.484Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2783,
-    "gradable": 2782,
+    "archived": 2785,
+    "gradable": 2784,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2782/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2784/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14945856970557483,
+    "meanModelWpaBurnPp": 0.14935120004343003,
     "totalModelWpaBurnPp": 415.7937409209092,
-    "exactCoachModelAgreement": 0.7904385334291877,
-    "actualGoRate": 0.204529115744069,
-    "modelGoRate": 0.25916606757728256
+    "exactCoachModelAgreement": 0.7905890804597702,
+    "actualGoRate": 0.20438218390804597,
+    "modelGoRate": 0.25897988505747127
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 193,
+    "GAME_NOT_FOUND": 192,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -297,17 +297,17 @@
     },
     {
       "team": "CHI",
-      "decisions": 90,
-      "gradable": 90,
-      "exactCoachModelAgreement": 0.8,
+      "decisions": 91,
+      "gradable": 91,
+      "exactCoachModelAgreement": 0.8021978021978022,
       "totalModelWpaBurnPp": 11.681945617819993,
-      "meanModelWpaBurnPp": 0.12979939575355548,
+      "meanModelWpaBurnPp": 0.12837302876725268,
       "costlyMistakes2Pp": 1,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.26666666666666666,
-      "modelGoRate": 0.2222222222222222,
-      "aggressionDelta": 0.044444444444444446,
-      "endgameDecisions": 8
+      "actualGoRate": 0.26373626373626374,
+      "modelGoRate": 0.21978021978021978,
+      "aggressionDelta": 0.04395604395604396,
+      "endgameDecisions": 9
     },
     {
       "team": "IND",
@@ -339,17 +339,17 @@
     },
     {
       "team": "GB",
-      "decisions": 79,
-      "gradable": 79,
-      "exactCoachModelAgreement": 0.759493670886076,
+      "decisions": 80,
+      "gradable": 80,
+      "exactCoachModelAgreement": 0.7625,
       "totalModelWpaBurnPp": 10.661219705567857,
-      "meanModelWpaBurnPp": 0.13495214817174503,
+      "meanModelWpaBurnPp": 0.1332652463195982,
       "costlyMistakes2Pp": 1,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.20253164556962025,
-      "modelGoRate": 0.1518987341772152,
-      "aggressionDelta": 0.05063291139240506,
-      "endgameDecisions": 10
+      "actualGoRate": 0.2,
+      "modelGoRate": 0.15,
+      "aggressionDelta": 0.05,
+      "endgameDecisions": 11
     },
     {
       "team": "KC",
@@ -1146,6 +1146,50 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873141:4018731413804",
+      "capturedAt": "2026-12-25T21:12:24.484Z",
+      "gameName": "GB @ CHI",
+      "kickoff": "2026-12-25T18:00Z",
+      "offense": "GB",
+      "defense": "CHI",
+      "quarter": 4,
+      "clock": "3:51",
+      "ydstogo": 27,
+      "yardline100": 31,
+      "scoreDiff": -11,
+      "actual": "FG",
+      "optimal": "FG",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "CLEAR",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": [
+        "FG_DOES_NOT_TIE_OR_LEAD"
+      ]
+    },
+    {
+      "id": "401873141:4018731414011",
+      "capturedAt": "2026-12-25T21:12:24.483Z",
+      "gameName": "GB @ CHI",
+      "kickoff": "2026-12-25T18:00Z",
+      "offense": "CHI",
+      "defense": "GB",
+      "quarter": 4,
+      "clock": "2:37",
+      "ydstogo": 6,
+      "yardline100": 50,
+      "scoreDiff": 8,
+      "actual": "PUNT",
+      "optimal": "PUNT",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "TOSS-UP",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873141:4018731413384",
       "capturedAt": "2026-12-25T20:40:32.640Z",
@@ -1953,48 +1997,6 @@
       "grade": "A",
       "modelWpaBurnPp": 0.41743305065552044,
       "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873139:4018731392972",
-      "capturedAt": "2026-12-22T03:41:48.851Z",
-      "gameName": "NE @ KC",
-      "kickoff": "2026-12-22T01:15Z",
-      "offense": "KC",
-      "defense": "NE",
-      "quarter": 3,
-      "clock": "3:06",
-      "ydstogo": 5,
-      "yardline100": 30,
-      "scoreDiff": 4,
-      "actual": "FG",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873139:4018731392853",
-      "capturedAt": "2026-12-22T03:41:48.844Z",
-      "gameName": "NE @ KC",
-      "kickoff": "2026-12-22T01:15Z",
-      "offense": "NE",
-      "defense": "KC",
-      "quarter": 3,
-      "clock": "4:39",
-      "ydstogo": 1,
-      "yardline100": 52,
-      "scoreDiff": -4,
-      "actual": "GO",
-      "optimal": "GO",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "LEAN",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []

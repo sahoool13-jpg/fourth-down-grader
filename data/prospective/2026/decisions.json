@@ -289907,6 +289907,214 @@
       },
       "reference": null,
       "snapshotHash": "72c9780fe7e9bbe77133535309ac4d405b828ede6fda122786d4aa11a291c13f"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873141:4018731413804",
+      "season": 2026,
+      "capturedAt": "2026-12-25T21:12:24.484Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873141",
+        "name": "GB @ CHI",
+        "kickoff": "2026-12-25T18:00Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "9",
+        "abbreviation": "GB",
+        "name": "Green Bay Packers"
+      },
+      "defense": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "3:51",
+        "secondsRemaining": 231,
+        "ydstogo": 27,
+        "yardline100": 31,
+        "fieldPositionText": "CHI 31",
+        "scoreDiff": -11,
+        "scoreText": "GB 10–21 CHI",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.03700000000000003,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731413804",
+        "actual": "FG",
+        "situationText": "4th & 27 at CHI 31"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.02528512458730013,
+          "baselineWp": 0.03700000000000003,
+          "options": {
+            "GO": 0.018184017775613605,
+            "FG": 0.043469142362913736,
+            "PUNT": 0.014403796577149732
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": true,
+          "endgameTags": [
+            "FG_DOES_NOT_TIE_OR_LEAD"
+          ],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.02869781001109536,
+          "baselineWp": 0.03700000000000003,
+          "options": {
+            "GO": 0.017865428932087483,
+            "FG": 0.046563238943182844,
+            "PUNT": 0.014403796577149732
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "aa55e9ecc213895028040500ecdd8e596714f60ab1c532c7306ef0938dc48ef1"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873141:4018731414011",
+      "season": 2026,
+      "capturedAt": "2026-12-25T21:12:24.483Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873141",
+        "name": "GB @ CHI",
+        "kickoff": "2026-12-25T18:00Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears"
+      },
+      "defense": {
+        "id": "9",
+        "abbreviation": "GB",
+        "name": "Green Bay Packers"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "2:37",
+        "secondsRemaining": 157,
+        "ydstogo": 6,
+        "yardline100": 50,
+        "fieldPositionText": "50",
+        "scoreDiff": 8,
+        "scoreText": "CHI 21–13 GB",
+        "timeouts": 3,
+        "opponentTimeouts": 1,
+        "baselineWp": 0.9462,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731414011",
+        "actual": "PUNT",
+        "situationText": "4th & 6 at 50"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0021879954023357184,
+          "baselineWp": 0.9462,
+          "options": {
+            "GO": 0.9285420449549046,
+            "FG": 0.9234420628262321,
+            "PUNT": 0.9307300403572403
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.8888888888888888,
+          "endgameActive": true,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0021879954023357184,
+          "baselineWp": 0.9462,
+          "options": {
+            "GO": 0.9285420449549046,
+            "FG": 0.9234420628262319,
+            "PUNT": 0.9307300403572403
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.8888888888888888,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "4c14310fd88f89e842a0049e420725c8380ebecb83c22771376614f3d8fad276"
     }
   ]
 }
