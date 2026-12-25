@@ -290120,6 +290120,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873142:4018731421014",
+      "season": 2026,
+      "capturedAt": "2026-12-25T22:41:43.136Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873142",
+        "name": "BUF @ DEN",
+        "kickoff": "2026-12-25T21:30Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "defense": {
+        "id": "7",
+        "abbreviation": "DEN",
+        "name": "Denver Broncos"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "14:02",
+        "secondsRemaining": 2642,
+        "ydstogo": 10,
+        "yardline100": 67,
+        "fieldPositionText": "BUF 33",
+        "scoreDiff": 0,
+        "scoreText": "BUF 3–3 DEN",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5575,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731421014",
+        "actual": "PUNT",
+        "situationText": "4th & 10 at BUF 33"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.014855874595219198,
+          "baselineWp": 0.5575,
+          "options": {
+            "GO": 0.5229915598378516,
+            "FG": null,
+            "PUNT": 0.5378474344330708
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.014855874595219198,
+          "baselineWp": 0.5575,
+          "options": {
+            "GO": 0.5229915598378516,
+            "FG": null,
+            "PUNT": 0.5378474344330708
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "fc60b6572da344435f0e3121e9f63233c6bf10a35cb934bccce6f8df33936372"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873142:4018731421240",
+      "season": 2026,
+      "capturedAt": "2026-12-25T22:41:43.135Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873142",
+        "name": "BUF @ DEN",
+        "kickoff": "2026-12-25T21:30Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "7",
+        "abbreviation": "DEN",
+        "name": "Denver Broncos"
+      },
+      "defense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "10:41",
+        "secondsRemaining": 2441,
+        "ydstogo": 12,
+        "yardline100": 44,
+        "fieldPositionText": "BUF 44",
+        "scoreDiff": 0,
+        "scoreText": "DEN 3–3 BUF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4156,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731421240",
+        "actual": "PUNT",
+        "situationText": "4th & 12 at BUF 44"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.00902817374375614,
+          "baselineWp": 0.4156,
+          "options": {
+            "GO": 0.38335328295513915,
+            "FG": 0.39545150709131477,
+            "PUNT": 0.38642333334755863
+          },
+          "grade": "B",
+          "wpRegret": 0.00902817374375614,
+          "wpRegretPp": 0.902817374375614,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.00902817374375614,
+          "baselineWp": 0.4156,
+          "options": {
+            "GO": 0.38335328295513915,
+            "FG": 0.39545150709131477,
+            "PUNT": 0.38642333334755863
+          },
+          "grade": "B",
+          "wpRegret": 0.00902817374375614,
+          "wpRegretPp": 0.902817374375614,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "7d91490610ff67a6938d4e88a5546f964c75696736c62829d867e172bac2a42b"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873142:401873142201",
       "season": 2026,
       "capturedAt": "2026-12-25T22:12:42.196Z",
@@ -290429,6 +290635,109 @@
       },
       "reference": null,
       "snapshotHash": "acfa4ba6d2db4c6ec619e6a043bd7ba7dada3119868b27a9e6685f2085df1fea"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873142:401873142879",
+      "season": 2026,
+      "capturedAt": "2026-12-25T22:41:43.054Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873142",
+        "name": "BUF @ DEN",
+        "kickoff": "2026-12-25T21:30Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "7",
+        "abbreviation": "DEN",
+        "name": "Denver Broncos"
+      },
+      "defense": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "14:54",
+        "secondsRemaining": 2694,
+        "ydstogo": 12,
+        "yardline100": 59,
+        "fieldPositionText": "DEN 41",
+        "scoreDiff": 0,
+        "scoreText": "DEN 3–3 BUF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4001,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873142879",
+        "actual": "PUNT",
+        "situationText": "4th & 12 at DEN 41"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.012548237192814504,
+          "baselineWp": 0.4001,
+          "options": {
+            "GO": 0.36866941537549897,
+            "FG": null,
+            "PUNT": 0.38121765256831347
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.012548237192814504,
+          "baselineWp": 0.4001,
+          "options": {
+            "GO": 0.36866941537549897,
+            "FG": null,
+            "PUNT": 0.38121765256831347
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "339c5975a880a9f1254196ac6c8f7f164eab0de2a1bbd9aec65c9d7d88ecd48f"
     }
   ]
 }
