@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-25T02:41:18.374Z",
+  "lastMaterialUpdateAt": "2026-12-25T03:16:35.463Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2762,
-    "gradable": 2761,
+    "archived": 2764,
+    "gradable": 2763,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2761/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2763/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.1499582361521925,
+    "meanModelWpaBurnPp": 0.14984968874998317,
     "totalModelWpaBurnPp": 414.0346900162035,
-    "exactCoachModelAgreement": 0.7895689967403114,
-    "actualGoRate": 0.20427381383556684,
-    "modelGoRate": 0.25932633103947844
+    "exactCoachModelAgreement": 0.7897213174086138,
+    "actualGoRate": 0.20412595005428882,
+    "modelGoRate": 0.2591386174448064
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 192,
+    "GAME_NOT_FOUND": 191,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -157,16 +157,16 @@
     },
     {
       "team": "HOU",
-      "decisions": 93,
-      "gradable": 93,
-      "exactCoachModelAgreement": 0.7634408602150538,
+      "decisions": 94,
+      "gradable": 94,
+      "exactCoachModelAgreement": 0.7659574468085106,
       "totalModelWpaBurnPp": 16.18041912970913,
-      "meanModelWpaBurnPp": 0.1739830013947218,
+      "meanModelWpaBurnPp": 0.17213211840116094,
       "costlyMistakes2Pp": 3,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.0967741935483871,
-      "modelGoRate": 0.1935483870967742,
-      "aggressionDelta": -0.0967741935483871,
+      "actualGoRate": 0.09574468085106383,
+      "modelGoRate": 0.19148936170212766,
+      "aggressionDelta": -0.09574468085106383,
       "endgameDecisions": 9
     },
     {
@@ -451,16 +451,16 @@
     },
     {
       "team": "PHI",
-      "decisions": 101,
-      "gradable": 101,
-      "exactCoachModelAgreement": 0.8316831683168316,
+      "decisions": 102,
+      "gradable": 102,
+      "exactCoachModelAgreement": 0.8333333333333334,
       "totalModelWpaBurnPp": 6.779300963615924,
-      "meanModelWpaBurnPp": 0.06712179171896955,
+      "meanModelWpaBurnPp": 0.06646373493741102,
       "costlyMistakes2Pp": 0,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.25742574257425743,
-      "modelGoRate": 0.24752475247524752,
-      "aggressionDelta": 0.009900990099009901,
+      "actualGoRate": 0.2549019607843137,
+      "modelGoRate": 0.24509803921568626,
+      "aggressionDelta": 0.00980392156862745,
       "endgameDecisions": 17
     },
     {
@@ -1146,6 +1146,48 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873140:4018731402783",
+      "capturedAt": "2026-12-25T03:16:35.462Z",
+      "gameName": "HOU @ PHI",
+      "kickoff": "2026-12-25T01:15Z",
+      "offense": "PHI",
+      "defense": "HOU",
+      "quarter": 3,
+      "clock": "5:03",
+      "ydstogo": 13,
+      "yardline100": 23,
+      "scoreDiff": -3,
+      "actual": "FG",
+      "optimal": "FG",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "CLEAR",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
+      "id": "401873140:4018731402432",
+      "capturedAt": "2026-12-25T03:16:35.399Z",
+      "gameName": "HOU @ PHI",
+      "kickoff": "2026-12-25T01:15Z",
+      "offense": "HOU",
+      "defense": "PHI",
+      "quarter": 3,
+      "clock": "11:10",
+      "ydstogo": 18,
+      "yardline100": 54,
+      "scoreDiff": 3,
+      "actual": "PUNT",
+      "optimal": "PUNT",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873140:4018731401919",
       "capturedAt": "2026-12-25T02:40:36.610Z",
@@ -1951,48 +1993,6 @@
       "grade": "B",
       "modelWpaBurnPp": 0.8919421024706664,
       "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873138:4018731381048",
-      "capturedAt": "2026-12-21T02:19:20.971Z",
-      "gameName": "DET @ MIN",
-      "kickoff": "2026-12-21T01:20Z",
-      "offense": "MIN",
-      "defense": "DET",
-      "quarter": 2,
-      "clock": "12:33",
-      "ydstogo": 8,
-      "yardline100": 63,
-      "scoreDiff": -3,
-      "actual": "PUNT",
-      "optimal": "PUNT",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873138:401873138330",
-      "capturedAt": "2026-12-21T01:46:28.233Z",
-      "gameName": "DET @ MIN",
-      "kickoff": "2026-12-21T01:20Z",
-      "offense": "DET",
-      "defense": "MIN",
-      "quarter": 1,
-      "clock": "8:27",
-      "ydstogo": 10,
-      "yardline100": 18,
-      "scoreDiff": 0,
-      "actual": "FG",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "CLEAR",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []
