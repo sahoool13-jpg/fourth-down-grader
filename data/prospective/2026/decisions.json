@@ -292725,6 +292725,109 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873145:4018731451853",
+      "season": 2026,
+      "capturedAt": "2026-12-26T23:11:37.112Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873145",
+        "name": "CIN @ IND",
+        "kickoff": "2026-12-26T21:30Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "4",
+        "abbreviation": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "defense": {
+        "id": "11",
+        "abbreviation": "IND",
+        "name": "Indianapolis Colts"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "0:52",
+        "secondsRemaining": 1852,
+        "ydstogo": 17,
+        "yardline100": 38,
+        "fieldPositionText": "IND 38",
+        "scoreDiff": 4,
+        "scoreText": "CIN 17–13 IND",
+        "timeouts": 3,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.7377,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731451853",
+        "actual": "FG",
+        "situationText": "4th & 17 at IND 38"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.021761138111595413,
+          "baselineWp": 0.7377,
+          "options": {
+            "GO": 0.6985910543586449,
+            "FG": 0.7262312643668175,
+            "PUNT": 0.7044701262552221
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.021761138111595413,
+          "baselineWp": 0.7377,
+          "options": {
+            "GO": 0.6985910543586449,
+            "FG": 0.7262312643668175,
+            "PUNT": 0.7044701262552221
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "bb70dab3d28bfa4c589b74f9bb47a84c5e0a2e5adcff58a77af7d5764ef6b57a"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873145:401873145362",
       "season": 2026,
       "capturedAt": "2026-12-26T22:11:50.265Z",
