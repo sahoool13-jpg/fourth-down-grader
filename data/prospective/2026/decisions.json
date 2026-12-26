@@ -291787,6 +291787,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873143:4018731432739",
+      "season": 2026,
+      "capturedAt": "2026-12-26T03:40:42.099Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873143",
+        "name": "LAR @ SEA",
+        "kickoff": "2026-12-26T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "defense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "1:27",
+        "secondsRemaining": 987,
+        "ydstogo": 19,
+        "yardline100": 43,
+        "fieldPositionText": "LAR 43",
+        "scoreDiff": 0,
+        "scoreText": "SEA 10–10 LAR",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5319,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731432739",
+        "actual": "PUNT",
+        "situationText": "4th & 19 at LAR 43"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.016629168205484712,
+          "baselineWp": 0.5319,
+          "options": {
+            "GO": 0.46767394225773967,
+            "FG": 0.49950652026558895,
+            "PUNT": 0.48287735206010424
+          },
+          "grade": "C",
+          "wpRegret": 0.016629168205484712,
+          "wpRegretPp": 1.6629168205484712,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.016629168205484712,
+          "baselineWp": 0.5319,
+          "options": {
+            "GO": 0.46767394225773967,
+            "FG": 0.49950652026558895,
+            "PUNT": 0.48287735206010424
+          },
+          "grade": "C",
+          "wpRegret": 0.016629168205484712,
+          "wpRegretPp": 1.6629168205484712,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "0de72617beb5e4d606867c25212f952d77fdd1ba2d9a64ca335794a27807592a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873143:4018731432903",
+      "season": 2026,
+      "capturedAt": "2026-12-26T03:40:42.128Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873143",
+        "name": "LAR @ SEA",
+        "kickoff": "2026-12-26T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "defense": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "13:16",
+        "secondsRemaining": 796,
+        "ydstogo": 1,
+        "yardline100": 71,
+        "fieldPositionText": "LAR 29",
+        "scoreDiff": 0,
+        "scoreText": "LAR 10–10 SEA",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.43089999999999995,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731432903",
+        "actual": "GO",
+        "situationText": "4th & 1 at LAR 29"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.008157810634531026,
+          "baselineWp": 0.43089999999999995,
+          "options": {
+            "GO": 0.4043700362072981,
+            "FG": null,
+            "PUNT": 0.3962122255727671
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.008157810634531026,
+          "baselineWp": 0.43089999999999995,
+          "options": {
+            "GO": 0.4043700362072981,
+            "FG": null,
+            "PUNT": 0.3962122255727671
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "ff16aee477690b32b07ab69fca0185aa6b64179a19551d70da161add7435030a"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873143:401873143748",
       "season": 2026,
       "capturedAt": "2026-12-26T02:17:15.349Z",

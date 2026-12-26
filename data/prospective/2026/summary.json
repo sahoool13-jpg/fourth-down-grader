@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-26T03:17:00.517Z",
+  "lastMaterialUpdateAt": "2026-12-26T03:40:42.129Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2803,
-    "gradable": 2802,
+    "archived": 2805,
+    "gradable": 2804,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2802/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2804/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14910260005444392,
-    "totalModelWpaBurnPp": 417.78548535255186,
-    "exactCoachModelAgreement": 0.7905067808708066,
-    "actualGoRate": 0.2044967880085653,
-    "modelGoRate": 0.2583868665239115
+    "meanModelWpaBurnPp": 0.14958930177357355,
+    "totalModelWpaBurnPp": 419.44840217310025,
+    "exactCoachModelAgreement": 0.7902995720399429,
+    "actualGoRate": 0.20470756062767476,
+    "modelGoRate": 0.2585592011412268
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 195,
+    "GAME_NOT_FOUND": 194,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -87,15 +87,15 @@
     },
     {
       "team": "LAR",
-      "decisions": 76,
-      "gradable": 76,
-      "exactCoachModelAgreement": 0.75,
+      "decisions": 77,
+      "gradable": 77,
+      "exactCoachModelAgreement": 0.7532467532467533,
       "totalModelWpaBurnPp": 24.199994064821723,
-      "meanModelWpaBurnPp": 0.3184209745371279,
+      "meanModelWpaBurnPp": 0.3142856372054769,
       "costlyMistakes2Pp": 5,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.18421052631578946,
-      "modelGoRate": 0.18421052631578946,
+      "actualGoRate": 0.19480519480519481,
+      "modelGoRate": 0.19480519480519481,
       "aggressionDelta": 0,
       "endgameDecisions": 7
     },
@@ -366,6 +366,20 @@
       "endgameDecisions": 12
     },
     {
+      "team": "SEA",
+      "decisions": 80,
+      "gradable": 80,
+      "exactCoachModelAgreement": 0.775,
+      "totalModelWpaBurnPp": 9.424086936540501,
+      "meanModelWpaBurnPp": 0.11780108670675626,
+      "costlyMistakes2Pp": 0,
+      "catastrophicMistakes5Pp": 0,
+      "actualGoRate": 0.125,
+      "modelGoRate": 0.2125,
+      "aggressionDelta": -0.0875,
+      "endgameDecisions": 11
+    },
+    {
       "team": "LAC",
       "decisions": 96,
       "gradable": 96,
@@ -434,20 +448,6 @@
       "modelGoRate": 0.3333333333333333,
       "aggressionDelta": -0.11458333333333333,
       "endgameDecisions": 13
-    },
-    {
-      "team": "SEA",
-      "decisions": 79,
-      "gradable": 79,
-      "exactCoachModelAgreement": 0.7848101265822784,
-      "totalModelWpaBurnPp": 7.76117011599203,
-      "meanModelWpaBurnPp": 0.09824265969610164,
-      "costlyMistakes2Pp": 0,
-      "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.12658227848101267,
-      "modelGoRate": 0.21518987341772153,
-      "aggressionDelta": -0.08860759493670886,
-      "endgameDecisions": 11
     },
     {
       "team": "PHI",
@@ -1146,6 +1146,48 @@
     }
   ],
   "recent": [
+    {
+      "id": "401873143:4018731432903",
+      "capturedAt": "2026-12-26T03:40:42.128Z",
+      "gameName": "LAR @ SEA",
+      "kickoff": "2026-12-26T01:15Z",
+      "offense": "LAR",
+      "defense": "SEA",
+      "quarter": 4,
+      "clock": "13:16",
+      "ydstogo": 1,
+      "yardline100": 71,
+      "scoreDiff": 0,
+      "actual": "GO",
+      "optimal": "GO",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
+      "id": "401873143:4018731432739",
+      "capturedAt": "2026-12-26T03:40:42.099Z",
+      "gameName": "LAR @ SEA",
+      "kickoff": "2026-12-26T01:15Z",
+      "offense": "SEA",
+      "defense": "LAR",
+      "quarter": 3,
+      "clock": "1:27",
+      "ydstogo": 19,
+      "yardline100": 43,
+      "scoreDiff": 0,
+      "actual": "PUNT",
+      "optimal": "FG",
+      "grade": "C",
+      "modelWpaBurnPp": 1.6629168205484712,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
     {
       "id": "401873143:4018731432399",
       "capturedAt": "2026-12-26T03:16:19.547Z",
@@ -1949,48 +1991,6 @@
       "grade": "B",
       "modelWpaBurnPp": 0.6467657876222499,
       "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873140:4018731402901",
-      "capturedAt": "2026-12-25T03:40:42.315Z",
-      "gameName": "HOU @ PHI",
-      "kickoff": "2026-12-25T01:15Z",
-      "offense": "HOU",
-      "defense": "PHI",
-      "quarter": 3,
-      "clock": "3:38",
-      "ydstogo": 2,
-      "yardline100": 63,
-      "scoreDiff": 0,
-      "actual": "PUNT",
-      "optimal": "PUNT",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873140:4018731402783",
-      "capturedAt": "2026-12-25T03:16:35.462Z",
-      "gameName": "HOU @ PHI",
-      "kickoff": "2026-12-25T01:15Z",
-      "offense": "PHI",
-      "defense": "HOU",
-      "quarter": 3,
-      "clock": "5:03",
-      "ydstogo": 13,
-      "yardline100": 23,
-      "scoreDiff": -3,
-      "actual": "FG",
-      "optimal": "FG",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "CLEAR",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []
