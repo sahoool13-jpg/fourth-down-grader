@@ -302093,6 +302093,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873149:4018731494533",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.444Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873149",
+        "name": "CLE @ BAL",
+        "kickoff": "2026-12-27T18:00Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "33",
+        "abbreviation": "BAL",
+        "name": "Baltimore Ravens"
+      },
+      "defense": {
+        "id": "5",
+        "abbreviation": "CLE",
+        "name": "Cleveland Browns"
+      },
+      "state": {
+        "quarter": 5,
+        "clock": "8:23",
+        "secondsRemaining": 503,
+        "ydstogo": 6,
+        "yardline100": 64,
+        "fieldPositionText": "BAL 36",
+        "scoreDiff": 0,
+        "scoreText": "BAL 20–20 CLE",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4461,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731494533",
+        "actual": "PUNT",
+        "situationText": "4th & 6 at BAL 36"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.014093875237312148,
+          "baselineWp": 0.4461,
+          "options": {
+            "GO": 0.39054870937380726,
+            "FG": null,
+            "PUNT": 0.4046425846111194
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.014093875237312148,
+          "baselineWp": 0.4461,
+          "options": {
+            "GO": 0.39054870937380726,
+            "FG": null,
+            "PUNT": 0.4046425846111194
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "d1b957f24214b07b87cd3f38554833ccda7fcba7d9e55b44abbef922cc2ef4b1"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873149:4018731494698",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.470Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873149",
+        "name": "CLE @ BAL",
+        "kickoff": "2026-12-27T18:00Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "5",
+        "abbreviation": "CLE",
+        "name": "Cleveland Browns"
+      },
+      "defense": {
+        "id": "33",
+        "abbreviation": "BAL",
+        "name": "Baltimore Ravens"
+      },
+      "state": {
+        "quarter": 5,
+        "clock": "4:58",
+        "secondsRemaining": 298,
+        "ydstogo": 6,
+        "yardline100": 61,
+        "fieldPositionText": "CLE 39",
+        "scoreDiff": 0,
+        "scoreText": "CLE 20–20 BAL",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4596,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731494698",
+        "actual": "PUNT",
+        "situationText": "4th & 6 at CLE 39"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.013879549167875038,
+          "baselineWp": 0.4596,
+          "options": {
+            "GO": 0.3961937207447305,
+            "FG": null,
+            "PUNT": 0.41007326991260556
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": true,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.013879549167875038,
+          "baselineWp": 0.4596,
+          "options": {
+            "GO": 0.3961937207447305,
+            "FG": null,
+            "PUNT": 0.41007326991260556
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "279d89f15f411005dbfc8993103e56b3f14d6f3517bbca48bbd8982fe0a6dda2"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873149:401873149583",
       "season": 2026,
       "capturedAt": "2026-12-27T18:40:43.865Z",
@@ -305320,6 +305526,727 @@
       },
       "reference": null,
       "snapshotHash": "7684578e19cf5d95869df8c07282f936f2675a0c091b19718a459e527d5b13ab"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873152:401873152252",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.473Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873152",
+        "name": "TEN @ LV",
+        "kickoff": "2026-12-27T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "defense": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "10:13",
+        "secondsRemaining": 3313,
+        "ydstogo": 5,
+        "yardline100": 22,
+        "fieldPositionText": "TEN 22",
+        "scoreDiff": 0,
+        "scoreText": "LV 0–0 TEN",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5095,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873152252",
+        "actual": "FG",
+        "situationText": "4th & 5 at TEN 22"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.01661181129467848,
+          "baselineWp": 0.5095,
+          "options": {
+            "GO": 0.48480531205010113,
+            "FG": 0.5014171233447796,
+            "PUNT": 0.4666510661241776
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.01661181129467848,
+          "baselineWp": 0.5095,
+          "options": {
+            "GO": 0.48480531205010113,
+            "FG": 0.5014171233447796,
+            "PUNT": 0.4666510661241776
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "5d29c3f8a906d65163ca2c9678ce369d4d83f0263c9bf440cae10d40f495b424"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873152:401873152351",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.471Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873152",
+        "name": "TEN @ LV",
+        "kickoff": "2026-12-27T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "defense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "9:19",
+        "secondsRemaining": 3259,
+        "ydstogo": 5,
+        "yardline100": 64,
+        "fieldPositionText": "TEN 36",
+        "scoreDiff": 0,
+        "scoreText": "TEN 0–0 LV",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.512,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873152351",
+        "actual": "PUNT",
+        "situationText": "4th & 5 at TEN 36"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.005445373139207843,
+          "baselineWp": 0.512,
+          "options": {
+            "GO": 0.48928178152897595,
+            "FG": null,
+            "PUNT": 0.4947271546681838
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.005445373139207843,
+          "baselineWp": 0.512,
+          "options": {
+            "GO": 0.48928178152897595,
+            "FG": null,
+            "PUNT": 0.4947271546681838
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "b4b710699854dceb1d49491c061997696d7cff39b414c2d55406b106fa6b8899"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873152:401873152494",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.467Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873152",
+        "name": "TEN @ LV",
+        "kickoff": "2026-12-27T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "defense": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "6:48",
+        "secondsRemaining": 3108,
+        "ydstogo": 1,
+        "yardline100": 53,
+        "fieldPositionText": "LV 47",
+        "scoreDiff": 0,
+        "scoreText": "LV 0–0 TEN",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.456,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873152494",
+        "actual": "GO",
+        "situationText": "4th & 1 at LV 47"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.008849954547824057,
+          "baselineWp": 0.456,
+          "options": {
+            "GO": 0.44486817831108594,
+            "FG": null,
+            "PUNT": 0.4360182237632619
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.008849954547824057,
+          "baselineWp": 0.456,
+          "options": {
+            "GO": 0.44486817831108594,
+            "FG": null,
+            "PUNT": 0.4360182237632619
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "be779a59be401e3abcddf7e44d58a40ed6e29c490017798d43a073880f67fac8"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873152:401873152692",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.468Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873152",
+        "name": "TEN @ LV",
+        "kickoff": "2026-12-27T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "defense": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "2:01",
+        "secondsRemaining": 2821,
+        "ydstogo": 3,
+        "yardline100": 4,
+        "fieldPositionText": "TEN 4",
+        "scoreDiff": 0,
+        "scoreText": "LV 0–0 TEN",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5257,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873152692",
+        "actual": "FG",
+        "situationText": "4th & 3 at TEN 4"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.018482658438835897,
+          "baselineWp": 0.5257,
+          "options": {
+            "GO": 0.5081423671991607,
+            "FG": 0.48965970876032483,
+            "PUNT": 0.447767795730107
+          },
+          "grade": "C",
+          "wpRegret": 0.018482658438835897,
+          "wpRegretPp": 1.8482658438835897,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.018482658438835897,
+          "baselineWp": 0.5257,
+          "options": {
+            "GO": 0.5081423671991607,
+            "FG": 0.48965970876032483,
+            "PUNT": 0.447767795730107
+          },
+          "grade": "C",
+          "wpRegret": 0.018482658438835897,
+          "wpRegretPp": 1.8482658438835897,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "47c265ca36aea31b930b73ca2c2dc8dfbc294b8bdd8914ffe7b75914eca2c93c"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873152:401873152835",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.503Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873152",
+        "name": "TEN @ LV",
+        "kickoff": "2026-12-27T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "defense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "0:55",
+        "secondsRemaining": 2755,
+        "ydstogo": 4,
+        "yardline100": 72,
+        "fieldPositionText": "TEN 28",
+        "scoreDiff": -3,
+        "scoreText": "TEN 0–3 LV",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.41500000000000004,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873152835",
+        "actual": "PUNT",
+        "situationText": "4th & 4 at TEN 28"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.006019345398976472,
+          "baselineWp": 0.41500000000000004,
+          "options": {
+            "GO": 0.39028079291655926,
+            "FG": null,
+            "PUNT": 0.39630013831553573
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.006019345398976472,
+          "baselineWp": 0.41500000000000004,
+          "options": {
+            "GO": 0.39028079291655926,
+            "FG": null,
+            "PUNT": 0.39630013831553573
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "88e808ed97e3364ccbb2bc53c17db475954e284bbbd25c09b42e20e235537395"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873153:401873153341",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.499Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873153",
+        "name": "SF @ KC",
+        "kickoff": "2026-12-27T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "8:13",
+        "secondsRemaining": 3193,
+        "ydstogo": 3,
+        "yardline100": 3,
+        "fieldPositionText": "KC 3",
+        "scoreDiff": 0,
+        "scoreText": "SF 0–0 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.6525000000000001,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873153341",
+        "actual": "FG",
+        "situationText": "4th & Goal at KC 3"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.016538290578339332,
+          "baselineWp": 0.6525000000000001,
+          "options": {
+            "GO": 0.6381866832952987,
+            "FG": 0.6216483927169594,
+            "PUNT": 0.5827181564960029
+          },
+          "grade": "C",
+          "wpRegret": 0.016538290578339332,
+          "wpRegretPp": 1.6538290578339332,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.016538290578339332,
+          "baselineWp": 0.6525000000000001,
+          "options": {
+            "GO": 0.6381866832952987,
+            "FG": 0.6216483927169594,
+            "PUNT": 0.5827181564960029
+          },
+          "grade": "C",
+          "wpRegret": 0.016538290578339332,
+          "wpRegretPp": 1.6538290578339332,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "8282f8776d4570ac7d2d7392f1409200a645ef0a7df9e442485fa8b987788642"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873153:401873153465",
+      "season": 2026,
+      "capturedAt": "2026-12-27T21:40:55.500Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873153",
+        "name": "SF @ KC",
+        "kickoff": "2026-12-27T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "6:55",
+        "secondsRemaining": 3115,
+        "ydstogo": 6,
+        "yardline100": 61,
+        "fieldPositionText": "KC 39",
+        "scoreDiff": -3,
+        "scoreText": "KC 0–3 SF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.3104,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873153465",
+        "actual": "PUNT",
+        "situationText": "4th & 6 at KC 39"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.004191835907699282,
+          "baselineWp": 0.3104,
+          "options": {
+            "GO": 0.291078378324694,
+            "FG": null,
+            "PUNT": 0.2952702142323933
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.004191835907699282,
+          "baselineWp": 0.3104,
+          "options": {
+            "GO": 0.291078378324694,
+            "FG": null,
+            "PUNT": 0.2952702142323933
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "1a0a7ee29f79239e7c0d70054c8f58c7064f7ce086a9f18cabb8541fd4dde08f"
     }
   ]
 }
