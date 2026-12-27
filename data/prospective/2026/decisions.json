@@ -293765,6 +293765,212 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873147:4018731471738",
+      "season": 2026,
+      "capturedAt": "2026-12-27T02:40:20.132Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873147",
+        "name": "WSH @ MIN",
+        "kickoff": "2026-12-27T01:00Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "28",
+        "abbreviation": "WSH",
+        "name": "Washington Commanders"
+      },
+      "defense": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "1:43",
+        "secondsRemaining": 1903,
+        "ydstogo": 2,
+        "yardline100": 15,
+        "fieldPositionText": "MIN 15",
+        "scoreDiff": -10,
+        "scoreText": "WSH 0–10 MIN",
+        "timeouts": 3,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.15680000000000005,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731471738",
+        "actual": "FG",
+        "situationText": "4th & 2 at MIN 15"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0012809754960542707,
+          "baselineWp": 0.15680000000000005,
+          "options": {
+            "GO": 0.14179816243969812,
+            "FG": 0.1430791379357524,
+            "PUNT": 0.12237418318152943
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0012809754960542707,
+          "baselineWp": 0.15680000000000005,
+          "options": {
+            "GO": 0.14179816243969812,
+            "FG": 0.1430791379357524,
+            "PUNT": 0.12237418318152943
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "33d28545d52467f66d4287d24a523ef33a67686c0c128585255b5a65c8886c54"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873147:4018731471917",
+      "season": 2026,
+      "capturedAt": "2026-12-27T02:40:20.194Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873147",
+        "name": "WSH @ MIN",
+        "kickoff": "2026-12-27T01:00Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "defense": {
+        "id": "28",
+        "abbreviation": "WSH",
+        "name": "Washington Commanders"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "0:36",
+        "secondsRemaining": 1836,
+        "ydstogo": 3,
+        "yardline100": 54,
+        "fieldPositionText": "MIN 46",
+        "scoreDiff": 7,
+        "scoreText": "MIN 10–3 WSH",
+        "timeouts": 1,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.8268,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731471917",
+        "actual": "PUNT",
+        "situationText": "4th & 3 at MIN 46"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0008598947979827631,
+          "baselineWp": 0.8268,
+          "options": {
+            "GO": 0.8118152947232896,
+            "FG": null,
+            "PUNT": 0.8109553999253069
+          },
+          "grade": "A",
+          "wpRegret": 0.0008598947979827631,
+          "wpRegretPp": 0.08598947979827631,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0008598947979827631,
+          "baselineWp": 0.8268,
+          "options": {
+            "GO": 0.8118152947232896,
+            "FG": null,
+            "PUNT": 0.8109553999253069
+          },
+          "grade": "A",
+          "wpRegret": 0.0008598947979827631,
+          "wpRegretPp": 0.08598947979827631,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "b2d3a0189326c36db3c82e30988df0f3ca8a23dad73d383877399b9b7993b3b8"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873147:401873147560",
       "season": 2026,
       "capturedAt": "2026-12-27T01:41:23.652Z",
