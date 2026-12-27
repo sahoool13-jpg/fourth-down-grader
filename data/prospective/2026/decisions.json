@@ -305739,6 +305739,109 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873152:4018731522038",
+      "season": 2026,
+      "capturedAt": "2026-12-27T22:40:34.672Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873152",
+        "name": "TEN @ LV",
+        "kickoff": "2026-12-27T21:05Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "defense": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "state": {
+        "quarter": 3,
+        "clock": "13:36",
+        "secondsRemaining": 1716,
+        "ydstogo": 1,
+        "yardline100": 57,
+        "fieldPositionText": "TEN 43",
+        "scoreDiff": -13,
+        "scoreText": "TEN 0–13 LV",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.13729999999999998,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731522038",
+        "actual": "GO",
+        "situationText": "4th & 1 at TEN 43"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.004846191554971013,
+          "baselineWp": 0.13729999999999998,
+          "options": {
+            "GO": 0.13003584526434678,
+            "FG": null,
+            "PUNT": 0.12518965370937576
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.004846191554971013,
+          "baselineWp": 0.13729999999999998,
+          "options": {
+            "GO": 0.13003584526434678,
+            "FG": null,
+            "PUNT": 0.12518965370937576
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "0e63d8c83ba06a4204c014abca34417b6a2fb06dbe24e1cbe810e0a0aad6779c"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873152:401873152252",
       "season": 2026,
       "capturedAt": "2026-12-27T21:40:55.473Z",
@@ -306360,6 +306463,418 @@
       },
       "reference": null,
       "snapshotHash": "8c80c62d68ec54d30d016d7dc3620464005364da67d26195f38928c8721f78aa"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873153:4018731531317",
+      "season": 2026,
+      "capturedAt": "2026-12-27T22:40:34.684Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873153",
+        "name": "SF @ KC",
+        "kickoff": "2026-12-27T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "8:12",
+        "secondsRemaining": 2292,
+        "ydstogo": 7,
+        "yardline100": 34,
+        "fieldPositionText": "KC 34",
+        "scoreDiff": 0,
+        "scoreText": "SF 3–3 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.6106,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731531317",
+        "actual": "FG",
+        "situationText": "4th & 7 at KC 34"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.017561258527953538,
+          "baselineWp": 0.6106,
+          "options": {
+            "GO": 0.5823581291426342,
+            "FG": 0.5999193876705877,
+            "PUNT": 0.5714236174613869
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.017561258527953538,
+          "baselineWp": 0.6106,
+          "options": {
+            "GO": 0.5823581291426342,
+            "FG": 0.5999193876705877,
+            "PUNT": 0.5714236174613869
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "d77830ede6768b3d5a83e9c9a72713273d11e7e3d524f916232bf9b34d801e72"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873153:4018731531565",
+      "season": 2026,
+      "capturedAt": "2026-12-27T22:40:34.679Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873153",
+        "name": "SF @ KC",
+        "kickoff": "2026-12-27T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "3:44",
+        "secondsRemaining": 2024,
+        "ydstogo": 6,
+        "yardline100": 15,
+        "fieldPositionText": "SF 15",
+        "scoreDiff": -3,
+        "scoreText": "KC 3–6 SF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.389,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731531565",
+        "actual": "FG",
+        "situationText": "4th & 6 at SF 15"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.01109185463023965,
+          "baselineWp": 0.389,
+          "options": {
+            "GO": 0.354029654175558,
+            "FG": 0.36512150880579763,
+            "PUNT": 0.32542092124355904
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "LEAN",
+          "edge": 0.01109185463023965,
+          "baselineWp": 0.389,
+          "options": {
+            "GO": 0.354029654175558,
+            "FG": 0.36512150880579763,
+            "PUNT": 0.32542092124355904
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "4a971c7159447915d59cc80ab2da29cf50dbdf7c2b567299f47b6814b7b2eaea"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873153:4018731531687",
+      "season": 2026,
+      "capturedAt": "2026-12-27T22:40:34.689Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873153",
+        "name": "SF @ KC",
+        "kickoff": "2026-12-27T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "defense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "2:09",
+        "secondsRemaining": 1929,
+        "ydstogo": 6,
+        "yardline100": 63,
+        "fieldPositionText": "SF 37",
+        "scoreDiff": 0,
+        "scoreText": "SF 6–6 KC",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.5571999999999999,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731531687",
+        "actual": "PUNT",
+        "situationText": "4th & 6 at SF 37"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.007896316064846864,
+          "baselineWp": 0.5571999999999999,
+          "options": {
+            "GO": 0.5257244403835505,
+            "FG": null,
+            "PUNT": 0.5336207564483973
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "LEAN",
+          "edge": 0.007896316064846864,
+          "baselineWp": 0.5571999999999999,
+          "options": {
+            "GO": 0.5257244403835505,
+            "FG": null,
+            "PUNT": 0.5336207564483973
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "039dac7a935b2e20d6636a081e045ebfbdc207d2a38ea442413e8171d1c96e7e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873153:4018731531831",
+      "season": 2026,
+      "capturedAt": "2026-12-27T22:40:34.697Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873153",
+        "name": "SF @ KC",
+        "kickoff": "2026-12-27T21:25Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "defense": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "0:47",
+        "secondsRemaining": 1847,
+        "ydstogo": 5,
+        "yardline100": 62,
+        "fieldPositionText": "KC 38",
+        "scoreDiff": 0,
+        "scoreText": "KC 6–6 SF",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.4015,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731531831",
+        "actual": "PUNT",
+        "situationText": "4th & 5 at KC 38"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0062932462529279865,
+          "baselineWp": 0.4015,
+          "options": {
+            "GO": 0.3720378033830524,
+            "FG": null,
+            "PUNT": 0.3783310496359804
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0062932462529279865,
+          "baselineWp": 0.4015,
+          "options": {
+            "GO": 0.3720378033830524,
+            "FG": null,
+            "PUNT": 0.3783310496359804
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "dca9968c1c31cb0a7dd540179b46a532d8886208ba4da0ce3d3f0d80bdeeb34b"
     },
     {
       "schemaVersion": 1,
