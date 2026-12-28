@@ -308651,6 +308651,315 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873154:4018731541400",
+      "season": 2026,
+      "capturedAt": "2026-12-28T02:40:49.772Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873154",
+        "name": "JAX @ DAL",
+        "kickoff": "2026-12-28T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "6",
+        "abbreviation": "DAL",
+        "name": "Dallas Cowboys"
+      },
+      "defense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "9:40",
+        "secondsRemaining": 2380,
+        "ydstogo": 1,
+        "yardline100": 22,
+        "fieldPositionText": "JAX 22",
+        "scoreDiff": -11,
+        "scoreText": "DAL 3–14 JAX",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.1769,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731541400",
+        "actual": "GO",
+        "situationText": "4th & 1 at JAX 22"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0007299829705726402,
+          "baselineWp": 0.1769,
+          "options": {
+            "GO": 0.16798920728738073,
+            "FG": 0.16871919025795337,
+            "PUNT": 0.14792571019298675
+          },
+          "grade": "A",
+          "wpRegret": 0.0007299829705726402,
+          "wpRegretPp": 0.07299829705726402,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0007299829705726402,
+          "baselineWp": 0.1769,
+          "options": {
+            "GO": 0.16798920728738073,
+            "FG": 0.16871919025795337,
+            "PUNT": 0.14792571019298675
+          },
+          "grade": "A",
+          "wpRegret": 0.0007299829705726402,
+          "wpRegretPp": 0.07299829705726402,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "cf456a5b9c8439d0eecdf91df8e9d98bc70d941f170703a88279b0510e8927fc"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873154:4018731541632",
+      "season": 2026,
+      "capturedAt": "2026-12-28T02:40:49.822Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873154",
+        "name": "JAX @ DAL",
+        "kickoff": "2026-12-28T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "6",
+        "abbreviation": "DAL",
+        "name": "Dallas Cowboys"
+      },
+      "defense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "6:50",
+        "secondsRemaining": 2210,
+        "ydstogo": 4,
+        "yardline100": 4,
+        "fieldPositionText": "JAX 4",
+        "scoreDiff": -11,
+        "scoreText": "DAL 3–14 JAX",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.1823,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731541632",
+        "actual": "GO",
+        "situationText": "4th & Goal at JAX 4"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.011614005505244496,
+          "baselineWp": 0.1823,
+          "options": {
+            "GO": 0.16842997228442708,
+            "FG": 0.15681596677918258,
+            "PUNT": 0.1341838055953398
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.011614005505244496,
+          "baselineWp": 0.1823,
+          "options": {
+            "GO": 0.16842997228442708,
+            "FG": 0.15681596677918258,
+            "PUNT": 0.1341838055953398
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "9ba2df26d5e66038c00adff48f4addd34cc32d2e74e05921b37c05b558503569"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873154:4018731541886",
+      "season": 2026,
+      "capturedAt": "2026-12-28T02:40:49.806Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873154",
+        "name": "JAX @ DAL",
+        "kickoff": "2026-12-28T01:20Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "defense": {
+        "id": "6",
+        "abbreviation": "DAL",
+        "name": "Dallas Cowboys"
+      },
+      "state": {
+        "quarter": 2,
+        "clock": "2:30",
+        "secondsRemaining": 1950,
+        "ydstogo": 1,
+        "yardline100": 47,
+        "fieldPositionText": "DAL 47",
+        "scoreDiff": 4,
+        "scoreText": "JAX 14–10 DAL",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.7071000000000001,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731541886",
+        "actual": "GO",
+        "situationText": "4th & 1 at DAL 47"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.014577366275429937,
+          "baselineWp": 0.7071000000000001,
+          "options": {
+            "GO": 0.6949396460257351,
+            "FG": 0.6782348079584438,
+            "PUNT": 0.6803622797503052
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "LEAN",
+          "edge": 0.014577366275429937,
+          "baselineWp": 0.7071000000000001,
+          "options": {
+            "GO": 0.6949396460257351,
+            "FG": 0.6782348079584438,
+            "PUNT": 0.6803622797503052
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "0a08680124d7911c2813c70b3cea603b2bcb74395c3260fa107018b12998be04"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873154:401873154521",
       "season": 2026,
       "capturedAt": "2026-12-28T02:19:53.990Z",
