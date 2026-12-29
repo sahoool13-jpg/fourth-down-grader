@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-29T03:25:08.551Z",
+  "lastMaterialUpdateAt": "2026-12-29T03:51:05.014Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2990,
-    "gradable": 2989,
+    "archived": 2991,
+    "gradable": 2990,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2989/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2990/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.145949080749808,
+    "meanModelWpaBurnPp": 0.14590026834821945,
     "totalModelWpaBurnPp": 436.24180236117616,
-    "exactCoachModelAgreement": 0.790565406490465,
-    "actualGoRate": 0.20240883238541318,
-    "modelGoRate": 0.25995316159250587
+    "exactCoachModelAgreement": 0.7906354515050167,
+    "actualGoRate": 0.20234113712374582,
+    "modelGoRate": 0.25986622073578597
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 207,
+    "GAME_NOT_FOUND": 206,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -143,15 +143,15 @@
     },
     {
       "team": "NYG",
-      "decisions": 104,
-      "gradable": 104,
-      "exactCoachModelAgreement": 0.8173076923076923,
+      "decisions": 105,
+      "gradable": 105,
+      "exactCoachModelAgreement": 0.819047619047619,
       "totalModelWpaBurnPp": 17.46447552345634,
-      "meanModelWpaBurnPp": 0.16792764926400328,
+      "meanModelWpaBurnPp": 0.1663283383186318,
       "costlyMistakes2Pp": 4,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.19230769230769232,
-      "modelGoRate": 0.19230769230769232,
+      "actualGoRate": 0.19047619047619047,
+      "modelGoRate": 0.19047619047619047,
       "aggressionDelta": 0,
       "endgameDecisions": 11
     },
@@ -1147,6 +1147,27 @@
   ],
   "recent": [
     {
+      "id": "401873155:4018731553442",
+      "capturedAt": "2026-12-29T03:51:05.013Z",
+      "gameName": "NYG @ DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "offense": "NYG",
+      "defense": "DET",
+      "quarter": 4,
+      "clock": "9:58",
+      "ydstogo": 8,
+      "yardline100": 26,
+      "scoreDiff": -7,
+      "actual": "FG",
+      "optimal": "FG",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "TOSS-UP",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
       "id": "401873155:4018731552706",
       "capturedAt": "2026-12-29T03:24:28.912Z",
       "gameName": "NYG @ DET",
@@ -1965,27 +1986,6 @@
       "grade": "A+",
       "modelWpaBurnPp": 0,
       "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873152:4018731522445",
-      "capturedAt": "2026-12-27T23:11:54.965Z",
-      "gameName": "TEN @ LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "offense": "TEN",
-      "defense": "LV",
-      "quarter": 3,
-      "clock": "7:42",
-      "ydstogo": 1,
-      "yardline100": 56,
-      "scoreDiff": -16,
-      "actual": "GO",
-      "optimal": "GO",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []
