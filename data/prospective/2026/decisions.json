@@ -311151,6 +311151,422 @@
     },
     {
       "schemaVersion": 1,
+      "id": "401873155:4018731553769",
+      "season": 2026,
+      "capturedAt": "2026-12-29T04:26:25.381Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873155",
+        "name": "NYG @ DET",
+        "kickoff": "2026-12-29T01:15Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions"
+      },
+      "defense": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "3:10",
+        "secondsRemaining": 190,
+        "ydstogo": 18,
+        "yardline100": 19,
+        "fieldPositionText": "NYG 19",
+        "scoreDiff": 4,
+        "scoreText": "DET 14–10 NYG",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.8825,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731553769",
+        "actual": "FG",
+        "situationText": "4th & 18 at NYG 19"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.04289917902093865,
+          "baselineWp": 0.8825,
+          "options": {
+            "GO": 0.8080359246915821,
+            "FG": 0.8509351037125208,
+            "PUNT": 0.8035879947445401
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": true,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "CLEAR",
+          "edge": 0.04289917902093865,
+          "baselineWp": 0.8825,
+          "options": {
+            "GO": 0.8080359246915821,
+            "FG": 0.8509351037125208,
+            "PUNT": 0.8035879947445401
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "bc15a4852545bc5c5ef4b318c09de2064f59fa50e5e07ee9c65ac35e7167cbb1"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873155:4018731553884",
+      "season": 2026,
+      "capturedAt": "2026-12-29T04:26:25.393Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873155",
+        "name": "NYG @ DET",
+        "kickoff": "2026-12-29T01:15Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants"
+      },
+      "defense": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "1:54",
+        "secondsRemaining": 114,
+        "ydstogo": 19,
+        "yardline100": 83,
+        "fieldPositionText": "NYG 17",
+        "scoreDiff": -7,
+        "scoreText": "NYG 10–17 DET",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.01880000000000004,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731553884",
+        "actual": "PUNT",
+        "situationText": "4th & 19 at NYG 17"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.0010272168319418826,
+          "baselineWp": 0.01880000000000004,
+          "options": {
+            "GO": 0.007003403332210686,
+            "FG": null,
+            "PUNT": 0.008030620164152569
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": true,
+          "endgameTags": [
+            "TRAILING_PUNT_SCARCITY"
+          ],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.002519089564517605,
+          "baselineWp": 0.01880000000000004,
+          "options": {
+            "GO": 0.007003403332210686,
+            "FG": null,
+            "PUNT": 0.009522492896728291
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "a624b3454229bdf3ff2b36111a5443dcf9c7fa48e55d497840f23b3b7798684e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873155:4018731553991",
+      "season": 2026,
+      "capturedAt": "2026-12-29T04:26:25.391Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873155",
+        "name": "NYG @ DET",
+        "kickoff": "2026-12-29T01:15Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions"
+      },
+      "defense": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "1:33",
+        "secondsRemaining": 93,
+        "ydstogo": 7,
+        "yardline100": 70,
+        "fieldPositionText": "DET 30",
+        "scoreDiff": 7,
+        "scoreText": "DET 17–10 NYG",
+        "timeouts": 3,
+        "opponentTimeouts": 1,
+        "baselineWp": 0.9374,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731553991",
+        "actual": "PUNT",
+        "situationText": "4th & 7 at DET 30"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0029001259205895247,
+          "baselineWp": 0.9374,
+          "options": {
+            "GO": 0.9246215594337064,
+            "FG": null,
+            "PUNT": 0.9217214335131169
+          },
+          "grade": "A",
+          "wpRegret": 0.0029001259205895247,
+          "wpRegretPp": 0.29001259205895247,
+          "robustness": 0.7777777777777778,
+          "endgameActive": true,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0.0029001259205895247,
+          "baselineWp": 0.9374,
+          "options": {
+            "GO": 0.9246215594337064,
+            "FG": null,
+            "PUNT": 0.9217214335131169
+          },
+          "grade": "A",
+          "wpRegret": 0.0029001259205895247,
+          "wpRegretPp": 0.29001259205895247,
+          "robustness": 0.7777777777777778,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "bfe5425fabff50ec9bcf35f41b5ba192ee27fd81690ded9fd7ee396e2c91c60e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873155:4018731554139",
+      "season": 2026,
+      "capturedAt": "2026-12-29T04:26:25.396Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873155",
+        "name": "NYG @ DET",
+        "kickoff": "2026-12-29T01:15Z",
+        "stateAtCapture": "post"
+      },
+      "offense": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants"
+      },
+      "defense": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions"
+      },
+      "state": {
+        "quarter": 4,
+        "clock": "0:24",
+        "secondsRemaining": 24,
+        "ydstogo": 18,
+        "yardline100": 84,
+        "fieldPositionText": "NYG 16",
+        "scoreDiff": -7,
+        "scoreText": "NYG 10–17 DET",
+        "timeouts": 1,
+        "opponentTimeouts": 2,
+        "baselineWp": 0.0010000000000000009,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "4018731554139",
+        "actual": "GO",
+        "situationText": "4th & 18 at NYG 16"
+      },
+      "model": {
+        "v051": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0,
+          "baselineWp": 0.0010000000000000009,
+          "options": {
+            "GO": 0.001,
+            "FG": null,
+            "PUNT": 0.001
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": true,
+          "endgameTags": [
+            "TRAILING_PUNT_SCARCITY"
+          ],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "GO",
+          "certainty": "TOSS-UP",
+          "edge": 0,
+          "baselineWp": 0.0010000000000000009,
+          "options": {
+            "GO": 0.001,
+            "FG": null,
+            "PUNT": 0.001
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "6c913ed533128bec034141779c485d355469166cf3b2e25b40c37a87f896cc79"
+    },
+    {
+      "schemaVersion": 1,
       "id": "401873155:401873155514",
       "season": 2026,
       "capturedAt": "2026-12-29T01:48:27.634Z",
