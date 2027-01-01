@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2027-01-01T02:41:20.106Z",
+  "lastMaterialUpdateAt": "2027-01-01T03:18:02.693Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 3001,
-    "gradable": 3000,
+    "archived": 3002,
+    "gradable": 3001,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 3000/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 3001/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,19 +42,19 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14566214321729676,
+    "meanModelWpaBurnPp": 0.14561360534884712,
     "totalModelWpaBurnPp": 436.98642965189026,
-    "exactCoachModelAgreement": 0.79,
-    "actualGoRate": 0.20233333333333334,
-    "modelGoRate": 0.26
+    "exactCoachModelAgreement": 0.7900699766744419,
+    "actualGoRate": 0.20226591136287905,
+    "modelGoRate": 0.2599133622125958
   },
   "benchmarkPipeline": {
     "READY": 0,
     "DATA_UNAVAILABLE": 0,
-    "GAME_NOT_FOUND": 208,
+    "GAME_NOT_FOUND": 207,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -227,16 +227,16 @@
     },
     {
       "team": "CIN",
-      "decisions": 74,
-      "gradable": 74,
-      "exactCoachModelAgreement": 0.7432432432432432,
+      "decisions": 75,
+      "gradable": 75,
+      "exactCoachModelAgreement": 0.7466666666666667,
       "totalModelWpaBurnPp": 14.635507528338096,
-      "meanModelWpaBurnPp": 0.1977771287613256,
+      "meanModelWpaBurnPp": 0.19514010037784127,
       "costlyMistakes2Pp": 1,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.17567567567567569,
-      "modelGoRate": 0.28378378378378377,
-      "aggressionDelta": -0.10810810810810811,
+      "actualGoRate": 0.17333333333333334,
+      "modelGoRate": 0.28,
+      "aggressionDelta": -0.10666666666666667,
       "endgameDecisions": 10
     },
     {
@@ -1147,6 +1147,27 @@
   ],
   "recent": [
     {
+      "id": "401873156:4018731562425",
+      "capturedAt": "2027-01-01T03:18:02.691Z",
+      "gameName": "BAL @ CIN",
+      "kickoff": "2027-01-01T01:15Z",
+      "offense": "CIN",
+      "defense": "BAL",
+      "quarter": 3,
+      "clock": "10:18",
+      "ydstogo": 8,
+      "yardline100": 27,
+      "scoreDiff": 0,
+      "actual": "FG",
+      "optimal": "FG",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "LEAN",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
       "id": "401873156:4018731561549",
       "capturedAt": "2027-01-01T02:40:36.181Z",
       "gameName": "BAL @ CIN",
@@ -1968,27 +1989,6 @@
       "optimal": "GO",
       "grade": "A+",
       "modelWpaBurnPp": 0,
-      "certainty": "TOSS-UP",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873153:4018731533675",
-      "capturedAt": "2026-12-28T00:34:49.659Z",
-      "gameName": "SF @ KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "offense": "KC",
-      "defense": "SF",
-      "quarter": 4,
-      "clock": "3:32",
-      "ydstogo": 1,
-      "yardline100": 16,
-      "scoreDiff": 11,
-      "actual": "FG",
-      "optimal": "GO",
-      "grade": "A+",
-      "modelWpaBurnPp": 0.04682352964600067,
       "certainty": "TOSS-UP",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
