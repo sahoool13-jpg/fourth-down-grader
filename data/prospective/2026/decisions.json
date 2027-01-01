@@ -311984,6 +311984,212 @@
       },
       "reference": null,
       "snapshotHash": "6c378ccf21b184169ac34e770bfec05d9fd5dfd175a0718ee883635b4198f785"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873156:401873156179",
+      "season": 2026,
+      "capturedAt": "2027-01-01T01:41:54.136Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873156",
+        "name": "BAL @ CIN",
+        "kickoff": "2027-01-01T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "33",
+        "abbreviation": "BAL",
+        "name": "Baltimore Ravens"
+      },
+      "defense": {
+        "id": "4",
+        "abbreviation": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "11:34",
+        "secondsRemaining": 3394,
+        "ydstogo": 1,
+        "yardline100": 42,
+        "fieldPositionText": "CIN 42",
+        "scoreDiff": 0,
+        "scoreText": "BAL 0–0 CIN",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.1765,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873156179",
+        "actual": "GO",
+        "situationText": "4th & 1 at CIN 42"
+      },
+      "model": {
+        "v051": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0003789932842246102,
+          "baselineWp": 0.1765,
+          "options": {
+            "GO": 0.17051917638478925,
+            "FG": 0.17089816966901386,
+            "PUNT": 0.16195769464810053
+          },
+          "grade": "A+",
+          "wpRegret": 0.0003789932842246102,
+          "wpRegretPp": 0.03789932842246102,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "FG",
+          "certainty": "TOSS-UP",
+          "edge": 0.0003789932842246102,
+          "baselineWp": 0.1765,
+          "options": {
+            "GO": 0.17051917638478925,
+            "FG": 0.17089816966901386,
+            "PUNT": 0.16195769464810053
+          },
+          "grade": "A+",
+          "wpRegret": 0.0003789932842246102,
+          "wpRegretPp": 0.03789932842246102,
+          "robustness": 0.6666666666666666,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "d7f607e3c52aa021855d0449ddde42388ad71c6467a845a7272210aeb93e25ef"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "401873156:401873156560",
+      "season": 2026,
+      "capturedAt": "2027-01-01T01:41:54.138Z",
+      "release": {
+        "tag": "v0.5.1",
+        "releaseVersion": "v0.5.1",
+        "releaseStatus": "PROMOTED",
+        "evaluatedCandidateCommit": "8daaa8f75787e4f28d25af6462142518f4594e9a",
+        "deployCommit": "3b959cd6a3f3af11b954c480825ca1ff489f1f17"
+      },
+      "game": {
+        "eventId": "401873156",
+        "name": "BAL @ CIN",
+        "kickoff": "2027-01-01T01:15Z",
+        "stateAtCapture": "in"
+      },
+      "offense": {
+        "id": "33",
+        "abbreviation": "BAL",
+        "name": "Baltimore Ravens"
+      },
+      "defense": {
+        "id": "4",
+        "abbreviation": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "state": {
+        "quarter": 1,
+        "clock": "6:14",
+        "secondsRemaining": 3074,
+        "ydstogo": 10,
+        "yardline100": 75,
+        "fieldPositionText": "BAL 25",
+        "scoreDiff": -7,
+        "scoreText": "BAL 0–7 CIN",
+        "timeouts": 3,
+        "opponentTimeouts": 3,
+        "baselineWp": 0.08860000000000001,
+        "indoor": false
+      },
+      "decision": {
+        "playId": "401873156560",
+        "actual": "PUNT",
+        "situationText": "4th & 10 at BAL 25"
+      },
+      "model": {
+        "v051": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.005069106033423282,
+          "baselineWp": 0.08860000000000001,
+          "options": {
+            "GO": 0.07784756860058469,
+            "FG": null,
+            "PUNT": 0.08291667463400797
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        },
+        "legacy": {
+          "optimal": "PUNT",
+          "certainty": "TOSS-UP",
+          "edge": 0.005069106033423282,
+          "baselineWp": 0.08860000000000001,
+          "options": {
+            "GO": 0.07784756860058469,
+            "FG": null,
+            "PUNT": 0.08291667463400797
+          },
+          "grade": "A+",
+          "wpRegret": 0,
+          "wpRegretPp": 0,
+          "robustness": 1,
+          "endgameActive": false,
+          "endgameTags": [],
+          "liveAnchorUsed": true
+        }
+      },
+      "outcome": {
+        "text": null
+      },
+      "integrity": {
+        "verifiedState": true,
+        "possessionSource": "start.team",
+        "fieldPositionSource": "start.downDistanceText",
+        "fieldPositionConflict": null,
+        "numericConflict": null,
+        "sourceConflict": null
+      },
+      "referencePipeline": {
+        "code": "PENDING",
+        "label": "PENDING"
+      },
+      "reference": null,
+      "snapshotHash": "1cb5678d296d6a7cdbc19acf6def002809d2df553a59ab8cb74d0feb0c9a4fe5"
     }
   ]
 }

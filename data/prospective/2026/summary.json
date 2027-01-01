@@ -4,7 +4,7 @@
   "status": "ACTIVE",
   "monitorStartAt": "2026-09-27T09:57:27Z",
   "releaseTag": "v0.5.1",
-  "lastMaterialUpdateAt": "2026-12-29T04:27:06.011Z",
+  "lastMaterialUpdateAt": "2027-01-01T01:41:54.139Z",
   "productionHealth": {
     "releaseVersion": "v0.5.1",
     "releaseStatus": "PROMOTED",
@@ -14,8 +14,8 @@
     "bootState": "READY"
   },
   "sample": {
-    "archived": 2995,
-    "gradable": 2994,
+    "archived": 2997,
+    "gradable": 2996,
     "referenceComparable": 0,
     "endgameReferenceComparable": 0
   },
@@ -26,7 +26,7 @@
   },
   "modelHealth": {
     "state": "LOCKED_SAMPLE",
-    "headline": "Freeze remains locked: 2994/500 gradable, 0/250 reference-comparable.",
+    "headline": "Freeze remains locked: 2996/500 gradable, 0/250 reference-comparable.",
     "mature": false,
     "triggers": []
   },
@@ -42,11 +42,11 @@
     }
   },
   "coachModel": {
-    "meanModelWpaBurnPp": 0.14580220940321814,
-    "totalModelWpaBurnPp": 436.5318149532351,
-    "exactCoachModelAgreement": 0.7905811623246493,
-    "actualGoRate": 0.20240480961923848,
-    "modelGoRate": 0.260187040748163
+    "meanModelWpaBurnPp": 0.14571752813139438,
+    "totalModelWpaBurnPp": 436.5697142816575,
+    "exactCoachModelAgreement": 0.7903871829105474,
+    "actualGoRate": 0.20260347129506007,
+    "modelGoRate": 0.26001335113484647
   },
   "benchmarkPipeline": {
     "READY": 0,
@@ -54,7 +54,7 @@
     "GAME_NOT_FOUND": 207,
     "PIPELINE_ERROR": 0,
     "NO_MATCH": 0,
-    "UNKNOWN": 0
+    "UNKNOWN": 1
   },
   "teams": [
     {
@@ -269,16 +269,16 @@
     },
     {
       "team": "BAL",
-      "decisions": 102,
-      "gradable": 102,
-      "exactCoachModelAgreement": 0.803921568627451,
-      "totalModelWpaBurnPp": 13.123530294515827,
-      "meanModelWpaBurnPp": 0.1286620617109395,
+      "decisions": 104,
+      "gradable": 104,
+      "exactCoachModelAgreement": 0.7980769230769231,
+      "totalModelWpaBurnPp": 13.161429622938288,
+      "meanModelWpaBurnPp": 0.12655220791286814,
       "costlyMistakes2Pp": 0,
       "catastrophicMistakes5Pp": 0,
-      "actualGoRate": 0.12745098039215685,
-      "modelGoRate": 0.2647058823529412,
-      "aggressionDelta": -0.13725490196078433,
+      "actualGoRate": 0.1346153846153846,
+      "modelGoRate": 0.25961538461538464,
+      "aggressionDelta": -0.125,
       "endgameDecisions": 10
     },
     {
@@ -1147,6 +1147,48 @@
   ],
   "recent": [
     {
+      "id": "401873156:401873156560",
+      "capturedAt": "2027-01-01T01:41:54.138Z",
+      "gameName": "BAL @ CIN",
+      "kickoff": "2027-01-01T01:15Z",
+      "offense": "BAL",
+      "defense": "CIN",
+      "quarter": 1,
+      "clock": "6:14",
+      "ydstogo": 10,
+      "yardline100": 75,
+      "scoreDiff": -7,
+      "actual": "PUNT",
+      "optimal": "PUNT",
+      "grade": "A+",
+      "modelWpaBurnPp": 0,
+      "certainty": "TOSS-UP",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
+      "id": "401873156:401873156179",
+      "capturedAt": "2027-01-01T01:41:54.136Z",
+      "gameName": "BAL @ CIN",
+      "kickoff": "2027-01-01T01:15Z",
+      "offense": "BAL",
+      "defense": "CIN",
+      "quarter": 1,
+      "clock": "11:34",
+      "ydstogo": 1,
+      "yardline100": 42,
+      "scoreDiff": 0,
+      "actual": "GO",
+      "optimal": "FG",
+      "grade": "A+",
+      "modelWpaBurnPp": 0.03789932842246102,
+      "certainty": "TOSS-UP",
+      "referenceStatus": "PENDING",
+      "referenceOptimal": null,
+      "endgameTags": []
+    },
+    {
       "id": "401873155:4018731554139",
       "capturedAt": "2026-12-29T04:26:25.396Z",
       "gameName": "NYG @ DET",
@@ -1948,48 +1990,6 @@
       "grade": "A+",
       "modelWpaBurnPp": 0,
       "certainty": "CLEAR",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873152:4018731523065",
-      "capturedAt": "2026-12-27T23:40:40.725Z",
-      "gameName": "TEN @ LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "offense": "LV",
-      "defense": "TEN",
-      "quarter": 3,
-      "clock": "0:38",
-      "ydstogo": 10,
-      "yardline100": 65,
-      "scoreDiff": 13,
-      "actual": "PUNT",
-      "optimal": "PUNT",
-      "grade": "A+",
-      "modelWpaBurnPp": 0,
-      "certainty": "LEAN",
-      "referenceStatus": "GAME_NOT_FOUND",
-      "referenceOptimal": null,
-      "endgameTags": []
-    },
-    {
-      "id": "401873152:4018731523535",
-      "capturedAt": "2026-12-27T23:40:40.713Z",
-      "gameName": "TEN @ LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "offense": "LV",
-      "defense": "TEN",
-      "quarter": 4,
-      "clock": "9:10",
-      "ydstogo": 6,
-      "yardline100": 42,
-      "scoreDiff": 13,
-      "actual": "PUNT",
-      "optimal": "FG",
-      "grade": "A",
-      "modelWpaBurnPp": 0.3073859627832576,
-      "certainty": "TOSS-UP",
       "referenceStatus": "GAME_NOT_FOUND",
       "referenceOptimal": null,
       "endgameTags": []
